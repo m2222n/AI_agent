@@ -81,13 +81,16 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           DATE=$(TZ=Asia/Seoul date +%Y-%m-%d)
-          # 동일 날짜 이슈 중복 방지
-          EXISTING=$(gh issue list \
+          # 장애 1건 = 이슈 1개. daily-collect가 이미 연 실패 이슈(또는 이전 날 알림)가 열려 있으면 댓글로 누적
+          OPEN=$(gh issue list \
             --repo ${{ github.repository }} \
-            --search "Daily collection missing ($DATE)" \
-            --state open --json number --jq 'length')
+            --state open --label bug --limit 50 --json number,title \
+            --jq '[.[] | select(.title | test("^🚨 (Data collection failed|Daily collection missing)"))] | .[0].number // empty')
 
-          if [ "$EXISTING" = "0" ]; then
+          if [ -n "$OPEN" ]; then
+            gh issue comment "$OPEN" --repo ${{ github.repository }} \
+              --body "watchdog: $DATE 재트리거도 실패 — [Actions](https://github.com/${{ github.repository }}/actions/workflows/daily-collect.yml)에서 수동 실행 필요"
+          else
             gh issue create \
               --repo ${{ github.repository }} \
               --title "🚨 Daily collection missing ($DATE)" \

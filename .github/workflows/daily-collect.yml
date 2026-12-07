@@ -30,7 +30,10 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install pykrx requests dart-fss python-dotenv
+          # --prefer-binary: 새 버전이 sdist만 먼저 올라온 순간(2026-11-29 lxml 6.2.1, wheel 업로드 전)
+          # 소스 빌드로 실패하지 않도록 wheel 있는 직전 버전을 고른다. 버전 고정은 하지 않음 —
+          # pykrx는 KRX API 변경을 따라가야 해서(2026-10 1.2.9로 복구) 최신을 유지해야 함.
+          pip install --prefer-binary pykrx requests dart-fss python-dotenv
 
       # 월요일(KST) 여부 판정 — 재무제표 수집 + 타임아웃 조정에 사용
       - name: Check if Monday (KST)
@@ -254,19 +257,47 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           DATE=$(TZ=Asia/Seoul date +%Y-%m-%d)
-          # 동일 날짜 이슈 중복 방지
-          EXISTING=$(gh issue list \
+          RUN_URL="https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          # 장애 1건 = 이슈 1개. 열린 수집 알림(watchdog 것 포함)이 있으면 새로 만들지 않고 댓글로 누적
+          # (예전엔 날짜마다 새 이슈 + watchdog 이슈까지 하루 2개씩 쌓였음)
+          OPEN=$(gh issue list \
             --repo ${{ github.repository }} \
-            --search "Data collection failed ($DATE)" \
-            --state open --json number --jq 'length')
-          if [ "$EXISTING" = "0" ]; then
+            --state open --label bug --limit 50 --json number,title \
+            --jq '[.[] | select(.title | test("^🚨 (Data collection failed|Daily collection missing)"))] | .[0].number // empty')
+          if [ -n "$OPEN" ]; then
+            gh issue comment "$OPEN" --repo ${{ github.repository }} \
+              --body "재발: $DATE 수집 실패 — [run]($RUN_URL)"
+          else
             gh issue create \
               --repo ${{ github.repository }} \
               --title "🚨 Data collection failed ($DATE)" \
               --body "Daily KRX data collection failed on $DATE.
 
-          [View workflow run](https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }})
+          [View workflow run]($RUN_URL)
 
+          다음 수집이 성공하면(누락 보충 포함) 이 이슈는 자동으로 닫힙니다.
           This issue was created automatically." \
               --label "bug"
           fi
+
+  # ── 수집 성공 시 열린 수집 알림 자동 종료 ──────────────────
+  # collect 성공 = 당일 수집 + 최근 10영업일 누락 보충까지 통과했다는 뜻이므로
+  # 앞선 실패로 열린 알림은 해소된 것. 사람이 닫지 않아 몇 주씩 열려 있던 문제 해결.
+  resolve-alerts:
+    runs-on: ubuntu-latest
+    needs: collect
+    if: success()
+    steps:
+      - name: Close resolved collection alerts
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          DATE=$(TZ=Asia/Seoul date +%Y-%m-%d)
+          RUN_URL="https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          for N in $(gh issue list \
+              --repo ${{ github.repository }} \
+              --state open --label bug --limit 50 --json number,title \
+              --jq '.[] | select(.title | test("^🚨 (Data collection failed|Daily collection missing)")) | .number'); do
+            gh issue close "$N" --repo ${{ github.repository }} \
+              --comment "자동 복구 확인: $DATE 수집 성공(최근 10영업일 누락 보충 통과) — [run]($RUN_URL)"
+          done
