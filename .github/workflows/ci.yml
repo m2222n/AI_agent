@@ -17,6 +17,11 @@ on:
 permissions:
   contents: read
 
+# 새 버전이 sdist만 먼저 올라온 순간 소스 빌드로 CI가 깨지지 않도록 wheel 있는 버전을 우선
+# (2026-11-29 lxml 6.2.1 sdist-only로 daily-collect가 실패한 것과 같은 유형 방지)
+env:
+  PIP_PREFER_BINARY: "1"
+
 jobs:
   test:
     runs-on: ubuntu-latest
