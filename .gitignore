@@ -50,4 +50,4 @@ ETF_RAG/src/data/bm25_cache/
 ETF_RAG/.coverage
 
 # Personal blog drafts (로컬만 보관)
-blog_briefing_for_web_claude.md
+blog_briefing*_for_web_claude.md
