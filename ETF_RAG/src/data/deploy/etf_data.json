@@ -1,7 +1,7 @@
 {
   "metadata": {
     "collection_date": "20261218",
-    "collected_at": "2026-12-18T15:56:51.248452",
+    "collected_at": "2026-12-19T15:09:03.872373",
     "total_etfs": 1199,
     "holdings_collected": 50
   },
@@ -335,7 +335,7 @@
         "volume": 12181,
         "trade_value": 110527000,
         "nav": 9077.45,
-        "base_index": 3435.94,
+        "base_index": 3461.85,
         "change": 440,
         "change_pct": 5.1
       },
@@ -1922,7 +1922,7 @@
         "volume": 14458,
         "trade_value": 97653092,
         "nav": 6949.95,
-        "base_index": 16787.86,
+        "base_index": 16352.35,
         "change": -40,
         "change_pct": -0.59
       },
@@ -1948,7 +1948,7 @@
         "volume": 1453,
         "trade_value": 11065755,
         "nav": 7838.22,
-        "base_index": 4754.53,
+        "base_index": 4864.84,
         "change": 215,
         "change_pct": 2.87
       },
@@ -1975,7 +1975,7 @@
         "volume": 2335,
         "trade_value": 22087540,
         "nav": 9511.6,
-        "base_index": 3081.07,
+        "base_index": 3100.29,
         "change": -80,
         "change_pct": -0.84
       },
@@ -2002,7 +2002,7 @@
         "volume": 702,
         "trade_value": 8074250,
         "nav": 11619.86,
-        "base_index": 1580.07,
+        "base_index": 1605.23,
         "change": -85,
         "change_pct": -0.73
       },
@@ -2029,7 +2029,7 @@
         "volume": 2996,
         "trade_value": 29427662,
         "nav": 9824.74,
-        "base_index": 2990.53,
+        "base_index": 3008.5,
         "change": 35,
         "change_pct": 0.36
       },
@@ -2083,7 +2083,7 @@
         "volume": 691,
         "trade_value": 8339360,
         "nav": 12100.05,
-        "base_index": 2896.89,
+        "base_index": 2920.41,
         "change": 425,
         "change_pct": 3.63
       },
@@ -2110,7 +2110,7 @@
         "volume": 17149,
         "trade_value": 464960314,
         "nav": 27323.35,
-        "base_index": 3987.46,
+        "base_index": 4046.07,
         "change": 645,
         "change_pct": 2.45
       },
@@ -2137,7 +2137,7 @@
         "volume": 20238,
         "trade_value": 287260035,
         "nav": 14191.42,
-        "base_index": 1917.59,
+        "base_index": 1916.41,
         "change": 35,
         "change_pct": 0.25
       },
@@ -2164,7 +2164,7 @@
         "volume": 17065,
         "trade_value": 274845410,
         "nav": 15944.5,
-        "base_index": 2404.15,
+        "base_index": 2430.4,
         "change": 415,
         "change_pct": 2.64
       },
@@ -2191,7 +2191,7 @@
         "volume": 970,
         "trade_value": 7341050,
         "nav": 7682.89,
-        "base_index": 949.01,
+        "base_index": 950.22,
         "change": 110,
         "change_pct": 1.47
       },
@@ -2218,7 +2218,7 @@
         "volume": 109,
         "trade_value": 4326220,
         "nav": 39874.51,
-        "base_index": 4388.3,
+        "base_index": 4450.33,
         "change": 1340,
         "change_pct": 3.5
       },
@@ -2515,7 +2515,7 @@
         "volume": 51318,
         "trade_value": 417739889,
         "nav": 8138.62,
-        "base_index": 569.2,
+        "base_index": 569.93,
         "change": -85,
         "change_pct": -1.03
       },
@@ -2569,7 +2569,7 @@
         "volume": 8059,
         "trade_value": 60735988,
         "nav": 7540.6,
-        "base_index": 959.21,
+        "base_index": 960.49,
         "change": -75,
         "change_pct": -0.99
       },
@@ -2650,7 +2650,7 @@
         "volume": 2317,
         "trade_value": 18906603,
         "nav": 8251.67,
-        "base_index": 4799.1,
+        "base_index": 4882.9,
         "change": 110,
         "change_pct": 1.37
       },
@@ -2703,7 +2703,7 @@
         "volume": 887,
         "trade_value": 13600945,
         "nav": 15492.32,
-        "base_index": 6633.5,
+        "base_index": 6753.33,
         "change": 340,
         "change_pct": 2.27
       },
@@ -2730,7 +2730,7 @@
         "volume": 27557,
         "trade_value": 227058105,
         "nav": 8301.26,
-        "base_index": 361.88,
+        "base_index": 366.64,
         "change": 100,
         "change_pct": 1.23
       },
@@ -2756,7 +2756,7 @@
         "volume": 442,
         "trade_value": 4373915,
         "nav": 9973.27,
-        "base_index": 2913.99,
+        "base_index": 2956.71,
         "change": 255,
         "change_pct": 2.64
       },
@@ -2783,7 +2783,7 @@
         "volume": 160028,
         "trade_value": 3335353105,
         "nav": 20946.33,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 320,
         "change_pct": 1.56
       },
@@ -2810,7 +2810,7 @@
         "volume": 8672,
         "trade_value": 146279325,
         "nav": 16944.28,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 340,
         "change_pct": 2.06
       },
@@ -2837,7 +2837,7 @@
         "volume": 1507,
         "trade_value": 17174050,
         "nav": 11363.28,
-        "base_index": 1332.71,
+        "base_index": 1342.52,
         "change": 55,
         "change_pct": 0.48
       },
@@ -2891,7 +2891,7 @@
         "volume": 509,
         "trade_value": 5583366,
         "nav": 10966.64,
-        "base_index": 4276.1,
+        "base_index": 4295.27,
         "change": 120,
         "change_pct": 1.1
       },
@@ -2918,7 +2918,7 @@
         "volume": 2265,
         "trade_value": 21445914,
         "nav": 9503.01,
-        "base_index": 66.06,
+        "base_index": 66.26,
         "change": -85,
         "change_pct": -0.89
       },
@@ -2945,7 +2945,7 @@
         "volume": 83041,
         "trade_value": 2231872503,
         "nav": 27157.06,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": 415,
         "change_pct": 1.57
       },
@@ -2972,7 +2972,7 @@
         "volume": 11214,
         "trade_value": 132700070,
         "nav": 11835.26,
-        "base_index": 270.03,
+        "base_index": 270.25,
         "change": -35,
         "change_pct": -0.29
       },
@@ -2999,7 +2999,7 @@
         "volume": 764,
         "trade_value": 9078395,
         "nav": 11870.95,
-        "base_index": 127.17,
+        "base_index": 127.18,
         "change": -65,
         "change_pct": -0.54
       },
@@ -3053,7 +3053,7 @@
         "volume": 27391,
         "trade_value": 768499835,
         "nav": 28756.79,
-        "base_index": 2281.62,
+        "base_index": 2278.58,
         "change": 645,
         "change_pct": 2.38
       },
@@ -3080,7 +3080,7 @@
         "volume": 8128,
         "trade_value": 210865679,
         "nav": 26691.76,
-        "base_index": 2281.62,
+        "base_index": 2278.58,
         "change": 690,
         "change_pct": 2.76
       },
@@ -3107,7 +3107,7 @@
         "volume": 64808,
         "trade_value": 361431249,
         "nav": 5389.24,
-        "base_index": 2281.62,
+        "base_index": 2278.58,
         "change": -210,
         "change_pct": -3.63
       },
@@ -3161,7 +3161,7 @@
         "volume": 3952,
         "trade_value": 61277910,
         "nav": 15855.58,
-        "base_index": 6581.52,
+        "base_index": 6959.46,
         "change": 335,
         "change_pct": 2.21
       },
@@ -3214,7 +3214,7 @@
         "volume": 12626,
         "trade_value": 96552896,
         "nav": 7847.51,
-        "base_index": 3010.1,
+        "base_index": 3041.53,
         "change": 15,
         "change_pct": 0.2
       },
@@ -3267,7 +3267,7 @@
         "volume": 38,
         "trade_value": 184740,
         "nav": 4846.61,
-        "base_index": 196.77,
+        "base_index": 196.66,
         "change": -45,
         "change_pct": -0.92
       },
@@ -3294,7 +3294,7 @@
         "volume": 0,
         "trade_value": 0,
         "nav": 11242.29,
-        "base_index": 196.77,
+        "base_index": 196.66,
         "change": 90,
         "change_pct": 0.81
       },
@@ -3321,7 +3321,7 @@
         "volume": 52,
         "trade_value": 418185,
         "nav": 8003.63,
-        "base_index": 196.77,
+        "base_index": 196.66,
         "change": -55,
         "change_pct": -0.68
       },
@@ -3348,7 +3348,7 @@
         "volume": 122,
         "trade_value": 1421125,
         "nav": 11696.13,
-        "base_index": 1848.78,
+        "base_index": 1890.78,
         "change": 225,
         "change_pct": 1.96
       },
@@ -3533,7 +3533,7 @@
         "volume": 18253,
         "trade_value": 255552413,
         "nav": 13989.71,
-        "base_index": 3084.27,
+        "base_index": 3134.08,
         "change": 245,
         "change_pct": 1.78
       },
@@ -3612,7 +3612,7 @@
         "volume": 72100,
         "trade_value": 1033676382,
         "nav": 14373.0,
-        "base_index": 2575.94,
+        "base_index": 2582.04,
         "change": -120,
         "change_pct": -0.83
       },
@@ -3843,7 +3843,7 @@
         "volume": 1072,
         "trade_value": 17636064,
         "nav": 16493.84,
-        "base_index": 6051.28,
+        "base_index": 6120.59,
         "change": 255,
         "change_pct": 1.57
       },
@@ -3870,7 +3870,7 @@
         "volume": 1490,
         "trade_value": 12407045,
         "nav": 8381.3,
-        "base_index": 3652.66,
+        "base_index": 3677.55,
         "change": -70,
         "change_pct": -0.83
       },
@@ -3897,7 +3897,7 @@
         "volume": 99,
         "trade_value": 1085665,
         "nav": 10955.43,
-        "base_index": 2709.68,
+        "base_index": 2727.42,
         "change": 175,
         "change_pct": 1.62
       },
@@ -3924,7 +3924,7 @@
         "volume": 1272,
         "trade_value": 18032015,
         "nav": 14114.81,
-        "base_index": 1977.77,
+        "base_index": 1976.97,
         "change": 85,
         "change_pct": 0.6
       },
@@ -3951,7 +3951,7 @@
         "volume": 4295,
         "trade_value": 65761370,
         "nav": 15238.3,
-        "base_index": 2278.77,
+        "base_index": 2277.42,
         "change": 70,
         "change_pct": 0.46
       },
@@ -3978,7 +3978,7 @@
         "volume": 29998,
         "trade_value": 480238150,
         "nav": 15924.53,
-        "base_index": 2438.64,
+        "base_index": 2436.91,
         "change": 185,
         "change_pct": 1.17
       },
@@ -4059,7 +4059,7 @@
         "volume": 744,
         "trade_value": 5980995,
         "nav": 7971.89,
-        "base_index": 63.23,
+        "base_index": 63.45,
         "change": 10,
         "change_pct": 0.13
       },
@@ -4221,7 +4221,7 @@
         "volume": 12173,
         "trade_value": 111331697,
         "nav": 9024.09,
-        "base_index": 4220.03,
+        "base_index": 4227.16,
         "change": -30,
         "change_pct": -0.33
       },
@@ -4247,7 +4247,7 @@
         "volume": 854,
         "trade_value": 7611272,
         "nav": 8971.16,
-        "base_index": 7500.82,
+        "base_index": 7514.94,
         "change": 50,
         "change_pct": 0.56
       },
@@ -4274,7 +4274,7 @@
         "volume": 25,
         "trade_value": 215505,
         "nav": 8645.59,
-        "base_index": 9601.79,
+        "base_index": 9628.66,
         "change": -30,
         "change_pct": -0.35
       },
@@ -4301,7 +4301,7 @@
         "volume": 2490,
         "trade_value": 13679485,
         "nav": 5488.7,
-        "base_index": 779.0,
+        "base_index": 775.6,
         "change": -35,
         "change_pct": -0.64
       },
@@ -4328,7 +4328,7 @@
         "volume": 4050,
         "trade_value": 20909490,
         "nav": 5071.02,
-        "base_index": 3539.0,
+        "base_index": 3554.57,
         "change": -15,
         "change_pct": -0.29
       },
@@ -4650,7 +4650,7 @@
         "volume": 371,
         "trade_value": 1639572,
         "nav": 4423.14,
-        "base_index": 500.25,
+        "base_index": 501.5,
         "change": -50,
         "change_pct": -1.11
       },
@@ -4677,7 +4677,7 @@
         "volume": 15798,
         "trade_value": 64739405,
         "nav": 4121.21,
-        "base_index": 500.25,
+        "base_index": 501.5,
         "change": 15,
         "change_pct": 0.37
       },
@@ -5529,7 +5529,7 @@
         "volume": 168,
         "trade_value": 5954185,
         "nav": 35434.9,
-        "base_index": 3591.61,
+        "base_index": 3591.65,
         "change": -330,
         "change_pct": -0.93
       },
@@ -5607,7 +5607,7 @@
         "volume": 20841,
         "trade_value": 559307182,
         "nav": 27227.46,
-        "base_index": 2217.3,
+        "base_index": 2210.82,
         "change": -810,
         "change_pct": -2.97
       },
@@ -5634,7 +5634,7 @@
         "volume": 697,
         "trade_value": 11943499,
         "nav": 17230.67,
-        "base_index": 3942.17,
+        "base_index": 4014.59,
         "change": -35,
         "change_pct": -0.2
       },
@@ -5661,7 +5661,7 @@
         "volume": 1341,
         "trade_value": 48341779,
         "nav": 36573.44,
-        "base_index": 16686.35,
+        "base_index": 16990.26,
         "change": 675,
         "change_pct": 1.92
       },
@@ -5688,7 +5688,7 @@
         "volume": 5261,
         "trade_value": 54793345,
         "nav": 10496.29,
-        "base_index": 657.42,
+        "base_index": 659.24,
         "change": 230,
         "change_pct": 2.26
       },
@@ -5769,7 +5769,7 @@
         "volume": 26810,
         "trade_value": 164999115,
         "nav": 6361.13,
-        "base_index": 6287.61,
+        "base_index": 6272.26,
         "change": 110,
         "change_pct": 1.83
       },
@@ -5795,7 +5795,7 @@
         "volume": 93502,
         "trade_value": 619023446,
         "nav": 6951.89,
-        "base_index": 10079.07,
+        "base_index": 9763.11,
         "change": 10,
         "change_pct": 0.15
       },
@@ -5821,7 +5821,7 @@
         "volume": 6280,
         "trade_value": 57487625,
         "nav": 9249.4,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 130,
         "change_pct": 1.45
       },
@@ -5847,7 +5847,7 @@
         "volume": 553,
         "trade_value": 9892580,
         "nav": 18006.42,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 345,
         "change_pct": 1.97
       },
@@ -5874,7 +5874,7 @@
         "volume": 178519,
         "trade_value": 1898706993,
         "nav": 10734.73,
-        "base_index": 4940.54,
+        "base_index": 5197.4,
         "change": 140,
         "change_pct": 1.33
       },
@@ -6006,7 +6006,7 @@
         "volume": 5244,
         "trade_value": 48611075,
         "nav": 9348.15,
-        "base_index": 540.6,
+        "base_index": 542.21,
         "change": 100,
         "change_pct": 1.08
       },
@@ -6694,7 +6694,7 @@
         "volume": 254,
         "trade_value": 8199195,
         "nav": 31665.79,
-        "base_index": 4096.66,
+        "base_index": 4096.36,
         "change": 420,
         "change_pct": 1.34
       },
@@ -7894,7 +7894,7 @@
         "volume": 98,
         "trade_value": 2199765,
         "nav": 22353.95,
-        "base_index": 3210.32,
+        "base_index": 3216.13,
         "change": -125,
         "change_pct": -0.56
       },
@@ -7921,7 +7921,7 @@
         "volume": 5,
         "trade_value": 130890,
         "nav": 26215.89,
-        "base_index": 3522.59,
+        "base_index": 3522.62,
         "change": 20,
         "change_pct": 0.08
       },
@@ -7948,7 +7948,7 @@
         "volume": 3436,
         "trade_value": 122176535,
         "nav": 35558.11,
-        "base_index": 3591.61,
+        "base_index": 3591.65,
         "change": -105,
         "change_pct": -0.29
       },
@@ -8029,7 +8029,7 @@
         "volume": 536,
         "trade_value": 8746375,
         "nav": 16297.36,
-        "base_index": 3653.33,
+        "base_index": 3689.49,
         "change": 120,
         "change_pct": 0.74
       },
@@ -8111,7 +8111,7 @@
         "volume": 5079,
         "trade_value": 131270478,
         "nav": 26100.34,
-        "base_index": 654.03,
+        "base_index": 654.44,
         "change": 505,
         "change_pct": 1.99
       },
@@ -8326,7 +8326,7 @@
         "volume": 9952,
         "trade_value": 114378254,
         "nav": 11490.39,
-        "base_index": 4795.47,
+        "base_index": 4846.45,
         "change": 105,
         "change_pct": 0.93
       },
@@ -8353,7 +8353,7 @@
         "volume": 454782,
         "trade_value": 10387491011,
         "nav": 22981.6,
-        "base_index": 3880.56,
+        "base_index": 4091.75,
         "change": 65,
         "change_pct": 0.28
       },
@@ -8380,7 +8380,7 @@
         "volume": 14452,
         "trade_value": 338468902,
         "nav": 23741.13,
-        "base_index": 8742.61,
+        "base_index": 8914.32,
         "change": 300,
         "change_pct": 1.31
       },
@@ -8431,7 +8431,7 @@
         "volume": 94380,
         "trade_value": 674814200,
         "nav": 7054.83,
-        "base_index": 4411.52,
+        "base_index": 3613.69,
         "change": -70,
         "change_pct": -0.99
       },
@@ -8456,7 +8456,7 @@
         "volume": 1813,
         "trade_value": 20239227,
         "nav": 11214.1,
-        "base_index": 1164.33,
+        "base_index": 1167.63,
         "change": 185,
         "change_pct": 1.67
       },
@@ -8483,7 +8483,7 @@
         "volume": 18354,
         "trade_value": 192901637,
         "nav": 10517.07,
-        "base_index": 2870.06,
+        "base_index": 2834.03,
         "change": 140,
         "change_pct": 1.34
       },
@@ -8537,7 +8537,7 @@
         "volume": 596,
         "trade_value": 11826480,
         "nav": 20196.84,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": 245,
         "change_pct": 1.25
       },
@@ -8564,7 +8564,7 @@
         "volume": 243,
         "trade_value": 3014672,
         "nav": 12496.46,
-        "base_index": 6836.45,
+        "base_index": 6990.41,
         "change": 0,
         "change_pct": 0.0
       },
@@ -8591,7 +8591,7 @@
         "volume": 930,
         "trade_value": 25014340,
         "nav": 26977.77,
-        "base_index": 6079.38,
+        "base_index": 6086.64,
         "change": 10,
         "change_pct": 0.04
       },
@@ -8779,7 +8779,7 @@
         "volume": 420,
         "trade_value": 2192152,
         "nav": 5218.71,
-        "base_index": 2718.43,
+        "base_index": 2725.1,
         "change": 100,
         "change_pct": 1.95
       },
@@ -8995,7 +8995,7 @@
         "volume": 55049,
         "trade_value": 1859491751,
         "nav": 33875.28,
-        "base_index": 378.75,
+        "base_index": 379.34,
         "change": -180,
         "change_pct": -0.53
       },
@@ -9022,7 +9022,7 @@
         "volume": 5590025,
         "trade_value": 55859504917,
         "nav": 9992.01,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 140,
         "change_pct": 1.42
       },
@@ -9251,7 +9251,7 @@
         "volume": 138388,
         "trade_value": 1654714926,
         "nav": 12004.09,
-        "base_index": 8586.39,
+        "base_index": 8684.15,
         "change": 85,
         "change_pct": 0.72
       },
@@ -9278,7 +9278,7 @@
         "volume": 53842,
         "trade_value": 522533010,
         "nav": 9680.57,
-        "base_index": 287.93,
+        "base_index": 290.07,
         "change": 85,
         "change_pct": 0.89
       },
@@ -9304,7 +9304,7 @@
         "volume": 28708,
         "trade_value": 375214852,
         "nav": 13064.27,
-        "base_index": 2043.79,
+        "base_index": 2062.26,
         "change": 60,
         "change_pct": 0.46
       },
@@ -9331,7 +9331,7 @@
         "volume": 32332583,
         "trade_value": 771201558618,
         "nav": 23972.6,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 360,
         "change_pct": 1.54
       },
@@ -9429,7 +9429,7 @@
         "volume": 244900,
         "trade_value": 4039053666,
         "nav": 16572.33,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 345,
         "change_pct": 2.14
       },
@@ -9456,7 +9456,7 @@
         "volume": 240781,
         "trade_value": 7383179180,
         "nav": 31368.29,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": 915,
         "change_pct": 3.09
       },
@@ -9483,7 +9483,7 @@
         "volume": 2353910,
         "trade_value": 379469414381,
         "nav": 162844.1,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": 2485,
         "change_pct": 1.57
       },
@@ -9581,7 +9581,7 @@
         "volume": 84898,
         "trade_value": 1780156305,
         "nav": 21157.77,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": 425,
         "change_pct": 2.07
       },
@@ -9635,7 +9635,7 @@
         "volume": 53154,
         "trade_value": 506879681,
         "nav": 9624.41,
-        "base_index": 1297.94,
+        "base_index": 1316.24,
         "change": -85,
         "change_pct": -0.88
       },
@@ -9662,7 +9662,7 @@
         "volume": 4016,
         "trade_value": 72594675,
         "nav": 18252.04,
-        "base_index": 1749.6,
+        "base_index": 1765.99,
         "change": 0,
         "change_pct": 0.0
       },
@@ -9689,7 +9689,7 @@
         "volume": 8051,
         "trade_value": 256975712,
         "nav": 32020.27,
-        "base_index": 48973.79,
+        "base_index": 49574.63,
         "change": 420,
         "change_pct": 1.33
       },
@@ -9716,7 +9716,7 @@
         "volume": 28222,
         "trade_value": 1659695069,
         "nav": 58744.19,
-        "base_index": 1271.65,
+        "base_index": 1271.8,
         "change": -290,
         "change_pct": -0.49
       },
@@ -9851,7 +9851,7 @@
         "volume": 1903521,
         "trade_value": 27400414483,
         "nav": 14398.6,
-        "base_index": 7152.19,
+        "base_index": 7261.62,
         "change": 200,
         "change_pct": 1.41
       },
@@ -9949,7 +9949,7 @@
         "volume": 139479,
         "trade_value": 1289285752,
         "nav": 9244.7,
-        "base_index": 318.61,
+        "base_index": 323.16,
         "change": 105,
         "change_pct": 1.15
       },
@@ -10029,7 +10029,7 @@
         "volume": 66569,
         "trade_value": 776913115,
         "nav": 11695.26,
-        "base_index": 180.97,
+        "base_index": 180.88,
         "change": -85,
         "change_pct": -0.72
       },
@@ -10056,7 +10056,7 @@
         "volume": 494943,
         "trade_value": 4597264042,
         "nav": 9307.14,
-        "base_index": 122.82,
+        "base_index": 122.86,
         "change": -50,
         "change_pct": -0.54
       },
@@ -10110,7 +10110,7 @@
         "volume": 15361,
         "trade_value": 112940263,
         "nav": 7431.71,
-        "base_index": 1375.3,
+        "base_index": 1396.84,
         "change": 165,
         "change_pct": 2.3
       },
@@ -10136,7 +10136,7 @@
         "volume": 922510,
         "trade_value": 24598148637,
         "nav": 26976.8,
-        "base_index": 8675.87,
+        "base_index": 8828.54,
         "change": 515,
         "change_pct": 1.97
       },
@@ -10234,7 +10234,7 @@
         "volume": 133759,
         "trade_value": 2225667395,
         "nav": 16827.78,
-        "base_index": 8675.87,
+        "base_index": 8828.54,
         "change": 385,
         "change_pct": 2.37
       },
@@ -10288,7 +10288,7 @@
         "volume": 4995,
         "trade_value": 224723338,
         "nav": 44983.23,
-        "base_index": 91.68,
+        "base_index": 91.93,
         "change": 55,
         "change_pct": 0.12
       },
@@ -10315,7 +10315,7 @@
         "volume": 548450,
         "trade_value": 9267003274,
         "nav": 17350.65,
-        "base_index": 2026.71,
+        "base_index": 2043.77,
         "change": 455,
         "change_pct": 2.78
       },
@@ -10342,7 +10342,7 @@
         "volume": 1706786,
         "trade_value": 58918827503,
         "nav": 35509.07,
-        "base_index": 10180.03,
+        "base_index": 10194.41,
         "change": 905,
         "change_pct": 2.71
       },
@@ -10957,7 +10957,7 @@
         "volume": 957,
         "trade_value": 16272850,
         "nav": 17107.25,
-        "base_index": 2410.17,
+        "base_index": 2440.35,
         "change": 10,
         "change_pct": 0.06
       },
@@ -10984,7 +10984,7 @@
         "volume": 51785,
         "trade_value": 270853385,
         "nav": 5170.3,
-        "base_index": 308.33,
+        "base_index": 308.02,
         "change": -65,
         "change_pct": -1.23
       },
@@ -11091,7 +11091,7 @@
         "volume": 32317,
         "trade_value": 394837624,
         "nav": 12300.43,
-        "base_index": 25660.25,
+        "base_index": 25728.55,
         "change": -15,
         "change_pct": -0.12
       },
@@ -11118,7 +11118,7 @@
         "volume": 1244,
         "trade_value": 38067810,
         "nav": 30821.35,
-        "base_index": 25660.25,
+        "base_index": 25728.55,
         "change": -200,
         "change_pct": -0.65
       },
@@ -11307,7 +11307,7 @@
         "volume": 283775,
         "trade_value": 3143944766,
         "nav": 11068.79,
-        "base_index": 456.52,
+        "base_index": 465.61,
         "change": 125,
         "change_pct": 1.14
       },
@@ -11549,7 +11549,7 @@
         "volume": 1365,
         "trade_value": 14557600,
         "nav": 10648.11,
-        "base_index": 7500.82,
+        "base_index": 7514.94,
         "change": 25,
         "change_pct": 0.24
       },
@@ -11603,7 +11603,7 @@
         "volume": 2171,
         "trade_value": 17351045,
         "nav": 7983.92,
-        "base_index": 1809.26,
+        "base_index": 1807.26,
         "change": 30,
         "change_pct": 0.38
       },
@@ -11630,7 +11630,7 @@
         "volume": 19081,
         "trade_value": 150877925,
         "nav": 7960.38,
-        "base_index": 1667.73,
+        "base_index": 1688.3,
         "change": 90,
         "change_pct": 1.14
       },
@@ -11657,7 +11657,7 @@
         "volume": 281403,
         "trade_value": 2902288053,
         "nav": 10295.05,
-        "base_index": 246.47,
+        "base_index": 247.8,
         "change": -55,
         "change_pct": -0.54
       },
@@ -11684,7 +11684,7 @@
         "volume": 91046,
         "trade_value": 722809752,
         "nav": 7872.21,
-        "base_index": 1664.44,
+        "base_index": 1647.65,
         "change": -170,
         "change_pct": -2.13
       },
@@ -11711,7 +11711,7 @@
         "volume": 18420,
         "trade_value": 63583365,
         "nav": 3435.43,
-        "base_index": 1664.44,
+        "base_index": 1647.65,
         "change": -115,
         "change_pct": -3.25
       },
@@ -11738,7 +11738,7 @@
         "volume": 36,
         "trade_value": 247670,
         "nav": 6895.72,
-        "base_index": 1916.36,
+        "base_index": 1912.74,
         "change": -40,
         "change_pct": -0.58
       },
@@ -11764,7 +11764,7 @@
         "volume": 2142,
         "trade_value": 12481434,
         "nav": 5821.88,
-        "base_index": 1547.83,
+        "base_index": 1538.49,
         "change": -75,
         "change_pct": -1.28
       },
@@ -11818,7 +11818,7 @@
         "volume": 28610,
         "trade_value": 86284905,
         "nav": 2964.11,
-        "base_index": 3539.0,
+        "base_index": 3554.57,
         "change": -20,
         "change_pct": -0.67
       },
@@ -11845,7 +11845,7 @@
         "volume": 316600,
         "trade_value": 1657645777,
         "nav": 5186.83,
-        "base_index": 3539.0,
+        "base_index": 3554.57,
         "change": -65,
         "change_pct": -1.24
       },
@@ -11980,7 +11980,7 @@
         "volume": 58780,
         "trade_value": 812204103,
         "nav": 13815.89,
-        "base_index": 1889.88,
+        "base_index": 1903.15,
         "change": 40,
         "change_pct": 0.29
       },
@@ -12623,7 +12623,7 @@
         "volume": 22462,
         "trade_value": 253579786,
         "nav": 11351.04,
-        "base_index": 1161.04,
+        "base_index": 1174.55,
         "change": 185,
         "change_pct": 1.67
       },
@@ -12837,7 +12837,7 @@
         "volume": 17554,
         "trade_value": 142208644,
         "nav": 8179.13,
-        "base_index": 1309.84,
+        "base_index": 1310.04,
         "change": -20,
         "change_pct": -0.25
       },
@@ -12864,7 +12864,7 @@
         "volume": 3215,
         "trade_value": 38199030,
         "nav": 11977.09,
-        "base_index": 1791.22,
+        "base_index": 1818.57,
         "change": 305,
         "change_pct": 2.63
       },
@@ -12891,7 +12891,7 @@
         "volume": 1111,
         "trade_value": 20223705,
         "nav": 18256.24,
-        "base_index": 4922.03,
+        "base_index": 4963.84,
         "change": 245,
         "change_pct": 1.36
       },
@@ -12945,7 +12945,7 @@
         "volume": 10839,
         "trade_value": 133941669,
         "nav": 12366.2,
-        "base_index": 844.24,
+        "base_index": 857.12,
         "change": 180,
         "change_pct": 1.48
       },
@@ -13269,7 +13269,7 @@
         "volume": 293,
         "trade_value": 3356235,
         "nav": 11500.26,
-        "base_index": 1454.72,
+        "base_index": 1457.46,
         "change": 205,
         "change_pct": 1.82
       },
@@ -13296,7 +13296,7 @@
         "volume": 4216,
         "trade_value": 56358159,
         "nav": 13434.81,
-        "base_index": 1456.54,
+        "base_index": 1454.43,
         "change": 165,
         "change_pct": 1.25
       },
@@ -13323,7 +13323,7 @@
         "volume": 8520,
         "trade_value": 484252225,
         "nav": 57356.5,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 2330,
         "change_pct": 4.27
       },
@@ -13431,7 +13431,7 @@
         "volume": 1794,
         "trade_value": 18157102,
         "nav": 10147.79,
-        "base_index": 4966.75,
+        "base_index": 5029.7,
         "change": 375,
         "change_pct": 3.86
       },
@@ -13458,7 +13458,7 @@
         "volume": 19487,
         "trade_value": 712949173,
         "nav": 36595.95,
-        "base_index": 7519.23,
+        "base_index": 7491.24,
         "change": 640,
         "change_pct": 1.78
       },
@@ -13485,7 +13485,7 @@
         "volume": 18,
         "trade_value": 241955,
         "nav": 13413.93,
-        "base_index": 76.59,
+        "base_index": 76.71,
         "change": 35,
         "change_pct": 0.26
       },
@@ -13539,7 +13539,7 @@
         "volume": 6426,
         "trade_value": 143257865,
         "nav": 22506.64,
-        "base_index": 3988.6,
+        "base_index": 4017.39,
         "change": 530,
         "change_pct": 2.44
       },
@@ -13593,7 +13593,7 @@
         "volume": 311723,
         "trade_value": 3204032902,
         "nav": 10336.27,
-        "base_index": 367.7,
+        "base_index": 372.68,
         "change": 155,
         "change_pct": 1.53
       },
@@ -13620,7 +13620,7 @@
         "volume": 1361014,
         "trade_value": 12265155217,
         "nav": 9112.79,
-        "base_index": 432.01,
+        "base_index": 438.25,
         "change": 130,
         "change_pct": 1.47
       },
@@ -13647,7 +13647,7 @@
         "volume": 127084,
         "trade_value": 1325469432,
         "nav": 10431.99,
-        "base_index": 692.2,
+        "base_index": 702.73,
         "change": 120,
         "change_pct": 1.16
       },
@@ -13674,7 +13674,7 @@
         "volume": 127626,
         "trade_value": 1614438975,
         "nav": 12794.29,
-        "base_index": 8359.27,
+        "base_index": 8480.15,
         "change": 225,
         "change_pct": 1.81
       },
@@ -13880,7 +13880,7 @@
         "volume": 111,
         "trade_value": 1595815,
         "nav": 14432.56,
-        "base_index": 6051.28,
+        "base_index": 6120.59,
         "change": 430,
         "change_pct": 3.09
       },
@@ -13907,7 +13907,7 @@
         "volume": 5296,
         "trade_value": 117388535,
         "nav": 22340.33,
-        "base_index": 6051.28,
+        "base_index": 6120.59,
         "change": 45,
         "change_pct": 0.2
       },
@@ -14096,7 +14096,7 @@
         "volume": 171281,
         "trade_value": 7949645099,
         "nav": 49115.18,
-        "base_index": 10180.03,
+        "base_index": 10194.41,
         "change": 3030,
         "change_pct": 6.93
       },
@@ -14203,7 +14203,7 @@
         "volume": 177,
         "trade_value": 1373100,
         "nav": 7772.79,
-        "base_index": 1016.28,
+        "base_index": 1017.59,
         "change": -80,
         "change_pct": -1.02
       },
@@ -14283,7 +14283,7 @@
         "volume": 2180,
         "trade_value": 21310980,
         "nav": 9859.77,
-        "base_index": 3466.74,
+        "base_index": 3589.75,
         "change": 105,
         "change_pct": 1.09
       },
@@ -15208,7 +15208,7 @@
         "volume": 20254,
         "trade_value": 154071247,
         "nav": 7635.67,
-        "base_index": 15.69,
+        "base_index": 15.7,
         "change": 95,
         "change_pct": 1.26
       },
@@ -15735,7 +15735,7 @@
         "volume": 6198,
         "trade_value": 168249076,
         "nav": 27391.92,
-        "base_index": 2638.35,
+        "base_index": 2638.0,
         "change": 180,
         "change_pct": 0.67
       },
@@ -15995,7 +15995,7 @@
         "volume": 13973,
         "trade_value": 353052900,
         "nav": 25244.39,
-        "base_index": 3477.86,
+        "base_index": 3477.9,
         "change": -20,
         "change_pct": -0.08
       },
@@ -16022,7 +16022,7 @@
         "volume": 328,
         "trade_value": 12450235,
         "nav": 37954.62,
-        "base_index": 1832.06,
+        "base_index": 1829.79,
         "change": 145,
         "change_pct": 0.38
       },
@@ -16049,7 +16049,7 @@
         "volume": 9141,
         "trade_value": 259928355,
         "nav": 28310.41,
-        "base_index": 3591.61,
+        "base_index": 3591.65,
         "change": 5,
         "change_pct": 0.02
       },
@@ -16076,7 +16076,7 @@
         "volume": 16412,
         "trade_value": 574609408,
         "nav": 35299.81,
-        "base_index": 4608.85,
+        "base_index": 4662.01,
         "change": 385,
         "change_pct": 1.11
       },
@@ -16103,7 +16103,7 @@
         "volume": 863,
         "trade_value": 18330370,
         "nav": 21273.39,
-        "base_index": 3653.33,
+        "base_index": 3689.49,
         "change": 115,
         "change_pct": 0.55
       },
@@ -16130,7 +16130,7 @@
         "volume": 68,
         "trade_value": 714080,
         "nav": 10426.85,
-        "base_index": 1457.67,
+        "base_index": 1474.53,
         "change": 105,
         "change_pct": 1.01
       },
@@ -16394,7 +16394,7 @@
         "volume": 20650,
         "trade_value": 209965373,
         "nav": 10147.87,
-        "base_index": 616.46,
+        "base_index": 617.7,
         "change": -20,
         "change_pct": -0.2
       },
@@ -16421,7 +16421,7 @@
         "volume": 181,
         "trade_value": 4758565,
         "nav": 26204.5,
-        "base_index": 15092.55,
+        "base_index": 15097.04,
         "change": -205,
         "change_pct": -0.78
       },
@@ -16529,7 +16529,7 @@
         "volume": 6882,
         "trade_value": 27884107,
         "nav": 4086.52,
-        "base_index": 214.21,
+        "base_index": 213.45,
         "change": -15,
         "change_pct": -0.37
       },
@@ -16718,7 +16718,7 @@
         "volume": 1365,
         "trade_value": 29226270,
         "nav": 21470.44,
-        "base_index": 1149.11,
+        "base_index": 1166.97,
         "change": 655,
         "change_pct": 3.15
       },
@@ -16745,7 +16745,7 @@
         "volume": 14449,
         "trade_value": 161842565,
         "nav": 11188.18,
-        "base_index": 3288.94,
+        "base_index": 3239.31,
         "change": 110,
         "change_pct": 0.99
       },
@@ -16772,7 +16772,7 @@
         "volume": 32208,
         "trade_value": 334292615,
         "nav": 10300.34,
-        "base_index": 3163.63,
+        "base_index": 3115.61,
         "change": -40,
         "change_pct": -0.39
       },
@@ -16960,7 +16960,7 @@
         "volume": 33042,
         "trade_value": 347771686,
         "nav": 10642.51,
-        "base_index": 3458.34,
+        "base_index": 3492.2,
         "change": 35,
         "change_pct": 0.33
       },
@@ -17057,20 +17057,6 @@
           "weight": 0.0
         },
         {
-          "stock_ticker": "S00347",
-          "stock_name": "",
-          "shares": 0.0,
-          "amount": 855388,
-          "weight": 0.0
-        },
-        {
-          "stock_ticker": "S01117",
-          "stock_name": "",
-          "shares": 0.0,
-          "amount": 855388,
-          "weight": 0.0
-        },
-        {
           "stock_ticker": "S03049",
           "stock_name": "",
           "shares": 0.0,
@@ -17085,7 +17071,7 @@
           "weight": 0.0
         },
         {
-          "stock_ticker": "S01117",
+          "stock_ticker": "S00347",
           "stock_name": "",
           "shares": 0.0,
           "amount": 855388,
@@ -17093,6 +17079,20 @@
         },
         {
           "stock_ticker": "S03049",
+          "stock_name": "",
+          "shares": 0.0,
+          "amount": 855388,
+          "weight": 0.0
+        },
+        {
+          "stock_ticker": "S01117",
+          "stock_name": "",
+          "shares": 0.0,
+          "amount": 855388,
+          "weight": 0.0
+        },
+        {
+          "stock_ticker": "S01117",
           "stock_name": "",
           "shares": 0.0,
           "amount": 855388,
@@ -17193,7 +17193,7 @@
         "volume": 284,
         "trade_value": 8861205,
         "nav": 31106.31,
-        "base_index": 10031.33,
+        "base_index": 10031.43,
         "change": -5,
         "change_pct": -0.02
       },
@@ -17220,7 +17220,7 @@
         "volume": 21733,
         "trade_value": 241660786,
         "nav": 11139.35,
-        "base_index": 210.35,
+        "base_index": 209.27,
         "change": -70,
         "change_pct": -0.63
       },
@@ -17301,7 +17301,7 @@
         "volume": 4,
         "trade_value": 50165,
         "nav": 12548.91,
-        "base_index": 102.44,
+        "base_index": 102.38,
         "change": 70,
         "change_pct": 0.56
       },
@@ -17328,7 +17328,7 @@
         "volume": 6410,
         "trade_value": 46121420,
         "nav": 7197.45,
-        "base_index": 102.44,
+        "base_index": 102.38,
         "change": -40,
         "change_pct": -0.55
       },
@@ -17355,7 +17355,7 @@
         "volume": 494206,
         "trade_value": 3501700441,
         "nav": 7104.41,
-        "base_index": 913.43,
+        "base_index": 914.62,
         "change": -35,
         "change_pct": -0.49
       },
@@ -17460,7 +17460,7 @@
         "volume": 61935,
         "trade_value": 792318178,
         "nav": 12863.78,
-        "base_index": 3496.75,
+        "base_index": 3673.05,
         "change": 215,
         "change_pct": 1.71
       },
@@ -17487,7 +17487,7 @@
         "volume": 344275,
         "trade_value": 3077897425,
         "nav": 9019.7,
-        "base_index": 3741.99,
+        "base_index": 3908.83,
         "change": 180,
         "change_pct": 2.05
       },
@@ -17512,7 +17512,7 @@
         "volume": 557890,
         "trade_value": 8252001229,
         "nav": 15117.91,
-        "base_index": 7045.2,
+        "base_index": 7097.0,
         "change": 280,
         "change_pct": 1.94
       },
@@ -17593,7 +17593,7 @@
         "volume": 129613,
         "trade_value": 1014794987,
         "nav": 8083.84,
-        "base_index": 3313.35,
+        "base_index": 3343.51,
         "change": 305,
         "change_pct": 4.07
       },
@@ -17619,7 +17619,7 @@
         "volume": 1939,
         "trade_value": 32314214,
         "nav": 16757.05,
-        "base_index": 4181.07,
+        "base_index": 4239.28,
         "change": -75,
         "change_pct": -0.45
       },
@@ -17646,7 +17646,7 @@
         "volume": 29307543,
         "trade_value": 633926345458,
         "nav": 21731.01,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 340,
         "change_pct": 1.6
       },
@@ -17744,7 +17744,7 @@
         "volume": 176,
         "trade_value": 2923030,
         "nav": 16727.31,
-        "base_index": 2327.25,
+        "base_index": 2373.4,
         "change": 95,
         "change_pct": 0.58
       },
@@ -17771,7 +17771,7 @@
         "volume": 12050,
         "trade_value": 213057026,
         "nav": 17796.88,
-        "base_index": 666.95,
+        "base_index": 675.12,
         "change": 80,
         "change_pct": 0.46
       },
@@ -17798,7 +17798,7 @@
         "volume": 324008,
         "trade_value": 2612288914,
         "nav": 8061.61,
-        "base_index": 372.8,
+        "base_index": 375.98,
         "change": -10,
         "change_pct": -0.12
       },
@@ -17825,7 +17825,7 @@
         "volume": 5029,
         "trade_value": 39807492,
         "nav": 7923.89,
-        "base_index": 112.94,
+        "base_index": 111.91,
         "change": 35,
         "change_pct": 0.45
       },
@@ -17852,7 +17852,7 @@
         "volume": 55,
         "trade_value": 611535,
         "nav": 11205.86,
-        "base_index": 220.19,
+        "base_index": 222.57,
         "change": 80,
         "change_pct": 0.72
       },
@@ -17879,7 +17879,7 @@
         "volume": 1,
         "trade_value": 10807,
         "nav": 10878.04,
-        "base_index": 423.51,
+        "base_index": 427.28,
         "change": -23,
         "change_pct": -0.21
       },
@@ -17906,7 +17906,7 @@
         "volume": 482,
         "trade_value": 4848405,
         "nav": 10157.35,
-        "base_index": 3199.47,
+        "base_index": 3246.12,
         "change": 160,
         "change_pct": 1.61
       },
@@ -17960,7 +17960,7 @@
         "volume": 19221,
         "trade_value": 266364662,
         "nav": 14000.66,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 305,
         "change_pct": 2.25
       },
@@ -17987,7 +17987,7 @@
         "volume": 5801,
         "trade_value": 105966790,
         "nav": 18355.19,
-        "base_index": 1228.71,
+        "base_index": 1257.44,
         "change": 270,
         "change_pct": 1.5
       },
@@ -18014,7 +18014,7 @@
         "volume": 714,
         "trade_value": 9387664,
         "nav": 13251.72,
-        "base_index": 859.49,
+        "base_index": 864.8,
         "change": -5,
         "change_pct": -0.04
       },
@@ -18041,7 +18041,7 @@
         "volume": 316653,
         "trade_value": 5048269782,
         "nav": 16012.13,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 315,
         "change_pct": 2.02
       },
@@ -18068,7 +18068,7 @@
         "volume": 1680,
         "trade_value": 28834100,
         "nav": 17230.71,
-        "base_index": 580.01,
+        "base_index": 594.8,
         "change": 80,
         "change_pct": 0.47
       },
@@ -18095,7 +18095,7 @@
         "volume": 9820,
         "trade_value": 185837045,
         "nav": 19180.18,
-        "base_index": 3328.62,
+        "base_index": 3384.45,
         "change": 455,
         "change_pct": 2.47
       },
@@ -18122,7 +18122,7 @@
         "volume": 72229,
         "trade_value": 893505036,
         "nav": 12476.36,
-        "base_index": 886.73,
+        "base_index": 897.74,
         "change": -45,
         "change_pct": -0.36
       },
@@ -18149,7 +18149,7 @@
         "volume": 47037,
         "trade_value": 674214341,
         "nav": 14390.37,
-        "base_index": 1792.55,
+        "base_index": 1795.08,
         "change": 5,
         "change_pct": 0.03
       },
@@ -18176,7 +18176,7 @@
         "volume": 1497,
         "trade_value": 16668715,
         "nav": 11177.7,
-        "base_index": 1198.07,
+        "base_index": 1213.07,
         "change": 60,
         "change_pct": 0.54
       },
@@ -18203,7 +18203,7 @@
         "volume": 12328237,
         "trade_value": 296872535101,
         "nav": 24324.69,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": 360,
         "change_pct": 1.52
       },
@@ -18301,7 +18301,7 @@
         "volume": 860922,
         "trade_value": 6463786577,
         "nav": 7542.5,
-        "base_index": 296.86,
+        "base_index": 299.71,
         "change": -55,
         "change_pct": -0.73
       },
@@ -18328,7 +18328,7 @@
         "volume": 68169,
         "trade_value": 1091670003,
         "nav": 16321.61,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": 645,
         "change_pct": 4.21
       },
@@ -18355,7 +18355,7 @@
         "volume": 152291,
         "trade_value": 1508756145,
         "nav": 9993.91,
-        "base_index": 3009.36,
+        "base_index": 3032.91,
         "change": 55,
         "change_pct": 0.56
       },
@@ -18380,7 +18380,7 @@
         "volume": 180274,
         "trade_value": 1072979456,
         "nav": 5904.31,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": -125,
         "change_pct": -2.05
       },
@@ -18407,7 +18407,7 @@
         "volume": 6112,
         "trade_value": 181060980,
         "nav": 29928.0,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": 565,
         "change_pct": 1.95
       },
@@ -18434,7 +18434,7 @@
         "volume": 405331,
         "trade_value": 8244044032,
         "nav": 20527.92,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": 410,
         "change_pct": 2.06
       },
@@ -18461,7 +18461,7 @@
         "volume": 18186,
         "trade_value": 412035274,
         "nav": 22892.1,
-        "base_index": 1851.35,
+        "base_index": 1881.08,
         "change": 600,
         "change_pct": 2.72
       },
@@ -18488,7 +18488,7 @@
         "volume": 50959,
         "trade_value": 585696030,
         "nav": 11487.92,
-        "base_index": 127.17,
+        "base_index": 127.18,
         "change": -50,
         "change_pct": -0.43
       },
@@ -18623,7 +18623,7 @@
         "volume": 16276,
         "trade_value": 69035840,
         "nav": 4305.32,
-        "base_index": 2459.98,
+        "base_index": 2650.0,
         "change": 25,
         "change_pct": 0.59
       },
@@ -18649,7 +18649,7 @@
         "volume": 2425,
         "trade_value": 36251209,
         "nav": 14963.9,
-        "base_index": 2667.86,
+        "base_index": 2687.17,
         "change": 280,
         "change_pct": 1.91
       },
@@ -18703,7 +18703,7 @@
         "volume": 496014,
         "trade_value": 20579891800,
         "nav": 42628.27,
-        "base_index": 14058.38,
+        "base_index": 14119.78,
         "change": 965,
         "change_pct": 2.39
       },
@@ -18730,7 +18730,7 @@
         "volume": 24276,
         "trade_value": 239843467,
         "nav": 9863.19,
-        "base_index": 7152.19,
+        "base_index": 7261.62,
         "change": 120,
         "change_pct": 1.23
       },
@@ -18755,7 +18755,7 @@
         "volume": 184201,
         "trade_value": 2282942302,
         "nav": 12394.39,
-        "base_index": 7152.19,
+        "base_index": 7261.62,
         "change": 170,
         "change_pct": 1.39
       },
@@ -18782,7 +18782,7 @@
         "volume": 57145,
         "trade_value": 557553002,
         "nav": 9757.87,
-        "base_index": 601.11,
+        "base_index": 610.22,
         "change": 95,
         "change_pct": 0.99
       },
@@ -18809,7 +18809,7 @@
         "volume": 344262,
         "trade_value": 3810404969,
         "nav": 11080.8,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 110,
         "change_pct": 1.01
       },
@@ -18836,7 +18836,7 @@
         "volume": 12402,
         "trade_value": 149485625,
         "nav": 12124.57,
-        "base_index": 383.48,
+        "base_index": 383.86,
         "change": 195,
         "change_pct": 1.63
       },
@@ -18863,7 +18863,7 @@
         "volume": 99433,
         "trade_value": 5678701284,
         "nav": 57774.44,
-        "base_index": 17373.78,
+        "base_index": 17606.72,
         "change": 1395,
         "change_pct": 2.5
       },
@@ -18890,7 +18890,7 @@
         "volume": 42902,
         "trade_value": 818629231,
         "nav": 19429.4,
-        "base_index": 5438.55,
+        "base_index": 5567.54,
         "change": 345,
         "change_pct": 1.85
       },
@@ -18917,7 +18917,7 @@
         "volume": 79262,
         "trade_value": 666564497,
         "nav": 8488.78,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": 145,
         "change_pct": 1.76
       },
@@ -18943,7 +18943,7 @@
         "volume": 96,
         "trade_value": 510335,
         "nav": 5371.84,
-        "base_index": 163.89,
+        "base_index": 168.64,
         "change": 45,
         "change_pct": 0.86
       },
@@ -18970,7 +18970,7 @@
         "volume": 642414,
         "trade_value": 3549235408,
         "nav": 5634.83,
-        "base_index": 3614.88,
+        "base_index": 3857.31,
         "change": 75,
         "change_pct": 1.38
       },
@@ -18996,7 +18996,7 @@
         "volume": 33591,
         "trade_value": 163218539,
         "nav": 4907.95,
-        "base_index": 5442.99,
+        "base_index": 5681.72,
         "change": 90,
         "change_pct": 1.9
       },
@@ -19023,7 +19023,7 @@
         "volume": 881,
         "trade_value": 83427270,
         "nav": 94720.42,
-        "base_index": 125.33,
+        "base_index": 125.53,
         "change": 15,
         "change_pct": 0.02
       },
@@ -19050,7 +19050,7 @@
         "volume": 1220,
         "trade_value": 9140575,
         "nav": 7628.23,
-        "base_index": 564.91,
+        "base_index": 574.38,
         "change": 170,
         "change_pct": 2.33
       },
@@ -19104,7 +19104,7 @@
         "volume": 50327,
         "trade_value": 633479979,
         "nav": 12774.79,
-        "base_index": 8783.48,
+        "base_index": 8924.35,
         "change": 250,
         "change_pct": 2.02
       },
@@ -19713,7 +19713,7 @@
         "volume": 4436,
         "trade_value": 182866384,
         "nav": 40412.51,
-        "base_index": 8265.29,
+        "base_index": 8288.23,
         "change": -255,
         "change_pct": -0.63
       },
@@ -19740,7 +19740,7 @@
         "volume": 19,
         "trade_value": 1064320,
         "nav": 56005.87,
-        "base_index": 117.74,
+        "base_index": 117.8,
         "change": -115,
         "change_pct": -0.2
       },
@@ -19767,7 +19767,7 @@
         "volume": 670,
         "trade_value": 15245240,
         "nav": 22718.42,
-        "base_index": 13262.8,
+        "base_index": 13283.23,
         "change": 95,
         "change_pct": 0.42
       },
@@ -19848,7 +19848,7 @@
         "volume": 1870,
         "trade_value": 12712990,
         "nav": 6811.18,
-        "base_index": 2700.22,
+        "base_index": 2728.67,
         "change": 25,
         "change_pct": 0.37
       },
@@ -19875,7 +19875,7 @@
         "volume": 3849,
         "trade_value": 44243164,
         "nav": 11571.42,
-        "base_index": 1363.58,
+        "base_index": 1371.34,
         "change": 425,
         "change_pct": 3.84
       },
@@ -19956,7 +19956,7 @@
         "volume": 1085,
         "trade_value": 13794215,
         "nav": 12796.53,
-        "base_index": 25660.25,
+        "base_index": 25728.55,
         "change": 110,
         "change_pct": 0.87
       },
@@ -19983,7 +19983,7 @@
         "volume": 69627,
         "trade_value": 868789841,
         "nav": 12554.8,
-        "base_index": 25660.25,
+        "base_index": 25728.55,
         "change": -40,
         "change_pct": -0.32
       },
@@ -20010,7 +20010,7 @@
         "volume": 105,
         "trade_value": 1071465,
         "nav": 10218.28,
-        "base_index": 62120.25,
+        "base_index": 62459.7,
         "change": -10,
         "change_pct": -0.1
       },
@@ -20037,7 +20037,7 @@
         "volume": 1462,
         "trade_value": 10886765,
         "nav": 7458.71,
-        "base_index": 14323.75,
+        "base_index": 14376.65,
         "change": -80,
         "change_pct": -1.07
       },
@@ -20064,7 +20064,7 @@
         "volume": 1938,
         "trade_value": 20643107,
         "nav": 10744.36,
-        "base_index": 1704.03,
+        "base_index": 1706.89,
         "change": 80,
         "change_pct": 0.76
       },
@@ -20172,7 +20172,7 @@
         "volume": 9532,
         "trade_value": 126374720,
         "nav": 13284.88,
-        "base_index": 1804.89,
+        "base_index": 1815.42,
         "change": 100,
         "change_pct": 0.76
       },
@@ -20199,7 +20199,7 @@
         "volume": 18579,
         "trade_value": 273205482,
         "nav": 14734.63,
-        "base_index": 2071.2,
+        "base_index": 2090.26,
         "change": 190,
         "change_pct": 1.31
       },
@@ -20226,7 +20226,7 @@
         "volume": 39785,
         "trade_value": 605242462,
         "nav": 15224.59,
-        "base_index": 2362.69,
+        "base_index": 2392.49,
         "change": 260,
         "change_pct": 1.74
       },
@@ -20253,7 +20253,7 @@
         "volume": 22984,
         "trade_value": 234047020,
         "nav": 10196.0,
-        "base_index": 2418.96,
+        "base_index": 2454.47,
         "change": 125,
         "change_pct": 1.25
       },
@@ -20413,7 +20413,7 @@
         "volume": 5840,
         "trade_value": 35668375,
         "nav": 6101.85,
-        "base_index": 1467.51,
+        "base_index": 1468.43,
         "change": -65,
         "change_pct": -1.06
       },
@@ -20440,7 +20440,7 @@
         "volume": 328659,
         "trade_value": 2899167608,
         "nav": 8800.62,
-        "base_index": 4451.6,
+        "base_index": 4473.06,
         "change": -35,
         "change_pct": -0.4
       },
@@ -20466,7 +20466,7 @@
         "volume": 8172,
         "trade_value": 132226630,
         "nav": 16120.32,
-        "base_index": 1672.94,
+        "base_index": 1674.26,
         "change": -130,
         "change_pct": -0.8
       },
@@ -20520,7 +20520,7 @@
         "volume": 4312,
         "trade_value": 91042325,
         "nav": 21287.24,
-        "base_index": 12778.1,
+        "base_index": 12788.88,
         "change": -55,
         "change_pct": -0.26
       },
@@ -20547,7 +20547,7 @@
         "volume": 50351,
         "trade_value": 91536650,
         "nav": 1803.26,
-        "base_index": 7500.82,
+        "base_index": 7514.94,
         "change": 3,
         "change_pct": 0.17
       },
@@ -20574,7 +20574,7 @@
         "volume": 841,
         "trade_value": 15479570,
         "nav": 18374.76,
-        "base_index": 7500.82,
+        "base_index": 7514.94,
         "change": -10,
         "change_pct": -0.05
       },
@@ -20655,7 +20655,7 @@
         "volume": 5828,
         "trade_value": 40302245,
         "nav": 6910.52,
-        "base_index": 2167.07,
+        "base_index": 2168.69,
         "change": -75,
         "change_pct": -1.08
       },
@@ -20682,7 +20682,7 @@
         "volume": 12947,
         "trade_value": 67398795,
         "nav": 5171.69,
-        "base_index": 3539.0,
+        "base_index": 3554.57,
         "change": -50,
         "change_pct": -0.96
       },
@@ -20709,7 +20709,7 @@
         "volume": 786553,
         "trade_value": 6083978599,
         "nav": 7525.98,
-        "base_index": 2147.91,
+        "base_index": 2095.16,
         "change": -260,
         "change_pct": -3.34
       },
@@ -21385,7 +21385,7 @@
         "volume": 3370,
         "trade_value": 66046990,
         "nav": 19863.22,
-        "base_index": 682.19,
+        "base_index": 695.69,
         "change": 425,
         "change_pct": 2.21
       },
@@ -21412,7 +21412,7 @@
         "volume": 71789,
         "trade_value": 552789384,
         "nav": 7724.78,
-        "base_index": 1718.66,
+        "base_index": 1729.52,
         "change": -5,
         "change_pct": -0.06
       },
@@ -21779,7 +21779,7 @@
         "volume": 23185,
         "trade_value": 235399770,
         "nav": 10151.36,
-        "base_index": 126.53,
+        "base_index": 126.7,
         "change": -50,
         "change_pct": -0.49
       },
@@ -21806,7 +21806,7 @@
         "volume": 22692,
         "trade_value": 233948250,
         "nav": 10285.46,
-        "base_index": 336.19,
+        "base_index": 337.13,
         "change": -15,
         "change_pct": -0.15
       },
@@ -22277,7 +22277,7 @@
         "volume": 5234,
         "trade_value": 119187180,
         "nav": 22725.02,
-        "base_index": 4754.97,
+        "base_index": 4767.4,
         "change": -110,
         "change_pct": -0.48
       },
@@ -22383,7 +22383,7 @@
         "volume": 35046,
         "trade_value": 751591633,
         "nav": 21710.2,
-        "base_index": 6839.11,
+        "base_index": 6958.48,
         "change": 195,
         "change_pct": 0.92
       },
@@ -22410,7 +22410,7 @@
         "volume": 39311,
         "trade_value": 403788719,
         "nav": 10426.69,
-        "base_index": 7404.74,
+        "base_index": 7399.89,
         "change": -20,
         "change_pct": -0.2
       },
@@ -22436,7 +22436,7 @@
         "volume": 75,
         "trade_value": 651816,
         "nav": 8534.92,
-        "base_index": 1267.22,
+        "base_index": 1247.01,
         "change": -55,
         "change_pct": -0.64
       },
@@ -22463,7 +22463,7 @@
         "volume": 35486,
         "trade_value": 554460946,
         "nav": 15996.07,
-        "base_index": 679.21,
+        "base_index": 717.59,
         "change": 320,
         "change_pct": 2.1
       },
@@ -22490,7 +22490,7 @@
         "volume": 2345,
         "trade_value": 54851700,
         "nav": 23607.92,
-        "base_index": 6889.08,
+        "base_index": 6882.97,
         "change": 450,
         "change_pct": 1.97
       },
@@ -22517,7 +22517,7 @@
         "volume": 130242,
         "trade_value": 1856146270,
         "nav": 14463.77,
-        "base_index": 24420.17,
+        "base_index": 24888.18,
         "change": 275,
         "change_pct": 1.97
       },
@@ -22571,7 +22571,7 @@
         "volume": 18990,
         "trade_value": 135422705,
         "nav": 7208.47,
-        "base_index": 3493.29,
+        "base_index": 3524.1,
         "change": 155,
         "change_pct": 2.23
       },
@@ -22597,7 +22597,7 @@
         "volume": 4100,
         "trade_value": 48258663,
         "nav": 11762.46,
-        "base_index": 2395.3,
+        "base_index": 2386.39,
         "change": 70,
         "change_pct": 0.6
       },
@@ -22624,7 +22624,7 @@
         "volume": 10834,
         "trade_value": 100861498,
         "nav": 9315.28,
-        "base_index": 1931.15,
+        "base_index": 1966.4,
         "change": 130,
         "change_pct": 1.41
       },
@@ -22651,7 +22651,7 @@
         "volume": 166,
         "trade_value": 2349815,
         "nav": 14225.14,
-        "base_index": 3290.46,
+        "base_index": 3226.6,
         "change": 145,
         "change_pct": 1.03
       },
@@ -22759,7 +22759,7 @@
         "volume": 7323,
         "trade_value": 133914535,
         "nav": 18799.29,
-        "base_index": 605.63,
+        "base_index": 653.09,
         "change": 445,
         "change_pct": 2.5
       },
@@ -22812,7 +22812,7 @@
         "volume": 1178,
         "trade_value": 9685789,
         "nav": 8223.42,
-        "base_index": 972.32,
+        "base_index": 983.81,
         "change": 95,
         "change_pct": 1.17
       },
@@ -23667,7 +23667,7 @@
         "volume": 40721,
         "trade_value": 1758095967,
         "nav": 43220.88,
-        "base_index": 18941.63,
+        "base_index": 19065.13,
         "change": 460,
         "change_pct": 1.09
       },
@@ -23719,7 +23719,7 @@
         "volume": 52,
         "trade_value": 682530,
         "nav": 13263.12,
-        "base_index": 657.42,
+        "base_index": 659.24,
         "change": 245,
         "change_pct": 1.91
       },
@@ -23905,7 +23905,7 @@
         "volume": 232238,
         "trade_value": 2660911293,
         "nav": 11917.43,
-        "base_index": 8441.06,
+        "base_index": 8392.92,
         "change": 370,
         "change_pct": 3.35
       },
@@ -23928,7 +23928,7 @@
         "volume": 53804,
         "trade_value": 1097448016,
         "nav": 21106.93,
-        "base_index": 10633.15,
+        "base_index": 10609.41,
         "change": 545,
         "change_pct": 2.76
       },
@@ -24009,7 +24009,7 @@
         "volume": 219327,
         "trade_value": 4373650242,
         "nav": 20025.0,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 310,
         "change_pct": 1.58
       },
@@ -24036,7 +24036,7 @@
         "volume": 3602,
         "trade_value": 65135745,
         "nav": 18196.76,
-        "base_index": 610.68,
+        "base_index": 617.83,
         "change": 305,
         "change_pct": 1.72
       },
@@ -24063,7 +24063,7 @@
         "volume": 20017,
         "trade_value": 204773330,
         "nav": 10224.8,
-        "base_index": 476.39,
+        "base_index": 480.02,
         "change": 20,
         "change_pct": 0.2
       },
@@ -24090,7 +24090,7 @@
         "volume": 356,
         "trade_value": 3399685,
         "nav": 9625.08,
-        "base_index": 2913.99,
+        "base_index": 2956.71,
         "change": 215,
         "change_pct": 2.3
       },
@@ -24117,7 +24117,7 @@
         "volume": 35197,
         "trade_value": 511743859,
         "nav": 14644.97,
-        "base_index": 2048.73,
+        "base_index": 2099.23,
         "change": 140,
         "change_pct": 0.97
       },
@@ -24144,7 +24144,7 @@
         "volume": 212731,
         "trade_value": 3252696195,
         "nav": 15434.26,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": 235,
         "change_pct": 1.57
       },
@@ -24198,7 +24198,7 @@
         "volume": 1447,
         "trade_value": 17639997,
         "nav": 12181.95,
-        "base_index": 18770.36,
+        "base_index": 19057.71,
         "change": 155,
         "change_pct": 1.29
       },
@@ -24225,7 +24225,7 @@
         "volume": 255322,
         "trade_value": 3366248717,
         "nav": 13191.99,
-        "base_index": 7152.19,
+        "base_index": 7261.62,
         "change": 170,
         "change_pct": 1.31
       },
@@ -24306,7 +24306,7 @@
         "volume": 82973,
         "trade_value": 442233526,
         "nav": 5420.16,
-        "base_index": 2709.7,
+        "base_index": 2872.6,
         "change": 0,
         "change_pct": 0.0
       },
@@ -24359,7 +24359,7 @@
         "volume": 40375,
         "trade_value": 584823709,
         "nav": 14674.07,
-        "base_index": 2569.02,
+        "base_index": 2614.22,
         "change": 300,
         "change_pct": 2.12
       },
@@ -24492,7 +24492,7 @@
         "volume": 287,
         "trade_value": 3397535,
         "nav": 11916.3,
-        "base_index": 253.03,
+        "base_index": 253.05,
         "change": 470,
         "change_pct": 4.13
       },
@@ -24931,7 +24931,7 @@
         "volume": 3008,
         "trade_value": 20358995,
         "nav": 6798.98,
-        "base_index": 1425.5,
+        "base_index": 1423.12,
         "change": -55,
         "change_pct": -0.81
       },
@@ -24958,7 +24958,7 @@
         "volume": 6085,
         "trade_value": 63397075,
         "nav": 10452.97,
-        "base_index": 1340.78,
+        "base_index": 1343.9,
         "change": -55,
         "change_pct": -0.53
       },
@@ -24985,7 +24985,7 @@
         "volume": 3550,
         "trade_value": 12134755,
         "nav": 3417.9,
-        "base_index": 1877.93,
+        "base_index": 1880.74,
         "change": -70,
         "change_pct": -2.03
       },
@@ -25307,7 +25307,7 @@
         "volume": 22,
         "trade_value": 297900,
         "nav": 13677.68,
-        "base_index": 390.68,
+        "base_index": 394.67,
         "change": 215,
         "change_pct": 1.61
       },
@@ -25361,7 +25361,7 @@
         "volume": 82159,
         "trade_value": 1085445748,
         "nav": 13196.26,
-        "base_index": 7152.19,
+        "base_index": 7261.62,
         "change": 240,
         "change_pct": 1.85
       },
@@ -25415,7 +25415,7 @@
         "volume": 8,
         "trade_value": 122250,
         "nav": 15287.7,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 195,
         "change_pct": 1.29
       },
@@ -25442,7 +25442,7 @@
         "volume": 377,
         "trade_value": 8779950,
         "nav": 23461.43,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 480,
         "change_pct": 2.1
       },
@@ -25469,7 +25469,7 @@
         "volume": 7,
         "trade_value": 112660,
         "nav": 16082.58,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 55,
         "change_pct": 0.34
       },
@@ -25496,7 +25496,7 @@
         "volume": 162,
         "trade_value": 2669620,
         "nav": 16558.65,
-        "base_index": 4609.39,
+        "base_index": 4662.01,
         "change": 280,
         "change_pct": 1.73
       },
@@ -25523,7 +25523,7 @@
         "volume": 1617,
         "trade_value": 20067628,
         "nav": 12516.73,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 225,
         "change_pct": 1.84
       },
@@ -25550,7 +25550,7 @@
         "volume": 831,
         "trade_value": 9134795,
         "nav": 11060.0,
-        "base_index": 2400.7,
+        "base_index": 2408.02,
         "change": 55,
         "change_pct": 0.5
       },
@@ -25577,7 +25577,7 @@
         "volume": 84,
         "trade_value": 1234800,
         "nav": 14703.47,
-        "base_index": 63.23,
+        "base_index": 63.45,
         "change": 55,
         "change_pct": 0.38
       },
@@ -25819,7 +25819,7 @@
         "volume": 8970,
         "trade_value": 162885325,
         "nav": 18291.44,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 280,
         "change_pct": 1.57
       },
@@ -25846,7 +25846,7 @@
         "volume": 369,
         "trade_value": 5190315,
         "nav": 14290.04,
-        "base_index": 5995.66,
+        "base_index": 6105.43,
         "change": 180,
         "change_pct": 1.29
       },
@@ -25873,7 +25873,7 @@
         "volume": 6457,
         "trade_value": 136215755,
         "nav": 21286.68,
-        "base_index": 35541.37,
+        "base_index": 36520.7,
         "change": 290,
         "change_pct": 1.39
       },
@@ -26166,7 +26166,7 @@
         "volume": 887,
         "trade_value": 12105435,
         "nav": 13784.85,
-        "base_index": 8201.19,
+        "base_index": 8350.51,
         "change": 205,
         "change_pct": 1.53
       },
@@ -26463,7 +26463,7 @@
         "volume": 5529,
         "trade_value": 126427645,
         "nav": 22974.16,
-        "base_index": 25660.25,
+        "base_index": 25728.55,
         "change": -95,
         "change_pct": -0.41
       },
@@ -26624,7 +26624,7 @@
         "volume": 81711,
         "trade_value": 2077683510,
         "nav": 26124.18,
-        "base_index": 17095.8,
+        "base_index": 17095.55,
         "change": 455,
         "change_pct": 1.84
       },
@@ -26651,7 +26651,7 @@
         "volume": 293017,
         "trade_value": 1827953796,
         "nav": 6176.0,
-        "base_index": 4380.66,
+        "base_index": 4380.94,
         "change": 55,
         "change_pct": 0.9
       },
@@ -26676,7 +26676,7 @@
         "volume": 1271,
         "trade_value": 16286855,
         "nav": 12853.49,
-        "base_index": 1297.81,
+        "base_index": 1312.72,
         "change": 345,
         "change_pct": 2.76
       },
@@ -26757,7 +26757,7 @@
         "volume": 526,
         "trade_value": 7787910,
         "nav": 14842.01,
-        "base_index": 9189.1,
+        "base_index": 9296.18,
         "change": 130,
         "change_pct": 0.88
       },
@@ -26864,7 +26864,7 @@
         "volume": 12248,
         "trade_value": 92793041,
         "nav": 7812.5,
-        "base_index": 3880.05,
+        "base_index": 3915.93,
         "change": 215,
         "change_pct": 2.95
       },
@@ -26890,7 +26890,7 @@
         "volume": 1312,
         "trade_value": 12515685,
         "nav": 9613.8,
-        "base_index": 744.08,
+        "base_index": 757.09,
         "change": 140,
         "change_pct": 1.49
       },
@@ -26917,7 +26917,7 @@
         "volume": 2042,
         "trade_value": 19065370,
         "nav": 9385.03,
-        "base_index": 5710.15,
+        "base_index": 5779.81,
         "change": 145,
         "change_pct": 1.58
       },
@@ -26944,7 +26944,7 @@
         "volume": 5698,
         "trade_value": 57656420,
         "nav": 10205.17,
-        "base_index": 577.99,
+        "base_index": 586.5,
         "change": 125,
         "change_pct": 1.25
       },
@@ -26971,7 +26971,7 @@
         "volume": 214233,
         "trade_value": 2051835725,
         "nav": 9693.03,
-        "base_index": 3207.39,
+        "base_index": 3219.07,
         "change": 110,
         "change_pct": 1.17
       },
@@ -26998,7 +26998,7 @@
         "volume": 1592,
         "trade_value": 30347130,
         "nav": 19175.29,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 320,
         "change_pct": 1.71
       },
@@ -27025,7 +27025,7 @@
         "volume": 3074,
         "trade_value": 53078965,
         "nav": 17341.23,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 330,
         "change_pct": 1.95
       },
@@ -27079,7 +27079,7 @@
         "volume": 4752,
         "trade_value": 99305305,
         "nav": 21117.87,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": 405,
         "change_pct": 1.98
       },
@@ -27106,7 +27106,7 @@
         "volume": 754,
         "trade_value": 9320000,
         "nav": 12330.68,
-        "base_index": 1271.65,
+        "base_index": 1271.8,
         "change": -55,
         "change_pct": -0.44
       },
@@ -27265,7 +27265,7 @@
         "volume": 103,
         "trade_value": 1577805,
         "nav": 15283.65,
-        "base_index": 1349.62,
+        "base_index": 1359.17,
         "change": 70,
         "change_pct": 0.46
       },
@@ -27292,7 +27292,7 @@
         "volume": 4491,
         "trade_value": 53594270,
         "nav": 12035.3,
-        "base_index": 2770.35,
+        "base_index": 2755.0,
         "change": 45,
         "change_pct": 0.38
       },
@@ -27319,7 +27319,7 @@
         "volume": 106,
         "trade_value": 1816885,
         "nav": 17384.1,
-        "base_index": 6865.64,
+        "base_index": 6966.24,
         "change": 25,
         "change_pct": 0.15
       },
@@ -27346,7 +27346,7 @@
         "volume": 16115,
         "trade_value": 161666879,
         "nav": 10162.99,
-        "base_index": 26566.32,
+        "base_index": 27007.93,
         "change": 205,
         "change_pct": 2.08
       },
@@ -27372,7 +27372,7 @@
         "volume": 51646,
         "trade_value": 644309223,
         "nav": 12757.07,
-        "base_index": 7993.0,
+        "base_index": 8509.56,
         "change": 255,
         "change_pct": 2.09
       },
@@ -27399,7 +27399,7 @@
         "volume": 4889,
         "trade_value": 27711905,
         "nav": 5801.25,
-        "base_index": 5322.47,
+        "base_index": 5468.5,
         "change": 65,
         "change_pct": 1.17
       },
@@ -27451,7 +27451,7 @@
         "volume": 30187,
         "trade_value": 423287414,
         "nav": 14096.72,
-        "base_index": 2191.6,
+        "base_index": 2242.69,
         "change": 295,
         "change_pct": 2.13
       },
@@ -27583,7 +27583,7 @@
         "volume": 16013,
         "trade_value": 150741345,
         "nav": 9487.53,
-        "base_index": 6693.82,
+        "base_index": 6750.07,
         "change": 120,
         "change_pct": 1.29
       },
@@ -27637,7 +27637,7 @@
         "volume": 50164,
         "trade_value": 728006870,
         "nav": 14553.89,
-        "base_index": 585.62,
+        "base_index": 587.67,
         "change": -165,
         "change_pct": -1.13
       },
@@ -27664,7 +27664,7 @@
         "volume": 138,
         "trade_value": 2208570,
         "nav": 16031.03,
-        "base_index": 777.32,
+        "base_index": 781.95,
         "change": 20,
         "change_pct": 0.13
       },
@@ -27691,7 +27691,7 @@
         "volume": 320,
         "trade_value": 5189430,
         "nav": 16247.25,
-        "base_index": 919.73,
+        "base_index": 927.32,
         "change": 115,
         "change_pct": 0.71
       },
@@ -27799,7 +27799,7 @@
         "volume": 1122,
         "trade_value": 36144270,
         "nav": 32235.62,
-        "base_index": 6411.43,
+        "base_index": 6438.05,
         "change": -235,
         "change_pct": -0.73
       },
@@ -27960,7 +27960,7 @@
         "volume": 2227,
         "trade_value": 23880455,
         "nav": 10764.18,
-        "base_index": 1935.83,
+        "base_index": 1965.76,
         "change": 15,
         "change_pct": 0.14
       },
@@ -28175,7 +28175,7 @@
         "volume": 83519,
         "trade_value": 3690574302,
         "nav": 44521.48,
-        "base_index": 475.12,
+        "base_index": 479.85,
         "change": 395,
         "change_pct": 0.91
       },
@@ -28229,7 +28229,7 @@
         "volume": 374,
         "trade_value": 4513913,
         "nav": 12109.03,
-        "base_index": 1357.1,
+        "base_index": 1375.4,
         "change": -45,
         "change_pct": -0.37
       },
@@ -28256,7 +28256,7 @@
         "volume": 19889,
         "trade_value": 340072432,
         "nav": 17176.5,
-        "base_index": 2981.62,
+        "base_index": 3032.81,
         "change": 145,
         "change_pct": 0.85
       },
@@ -28283,7 +28283,7 @@
         "volume": 3561,
         "trade_value": 38057930,
         "nav": 10753.23,
-        "base_index": 2367.23,
+        "base_index": 2394.27,
         "change": 95,
         "change_pct": 0.9
       },
@@ -28310,7 +28310,7 @@
         "volume": 34056,
         "trade_value": 231373220,
         "nav": 6696.44,
-        "base_index": 3473.49,
+        "base_index": 3588.99,
         "change": 5,
         "change_pct": 0.07
       },
@@ -28336,7 +28336,7 @@
         "volume": 18173,
         "trade_value": 502452677,
         "nav": 27853.39,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 465,
         "change_pct": 1.71
       },
@@ -28363,7 +28363,7 @@
         "volume": 533328,
         "trade_value": 19414556346,
         "nav": 36858.73,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": 700,
         "change_pct": 1.96
       },
@@ -28417,7 +28417,7 @@
         "volume": 72807,
         "trade_value": 962364162,
         "nav": 12926.99,
-        "base_index": 2486.89,
+        "base_index": 2482.64,
         "change": -230,
         "change_pct": -1.75
       },
@@ -28939,7 +28939,7 @@
         "volume": 147368,
         "trade_value": 1475255219,
         "nav": 10083.02,
-        "base_index": 2746.22,
+        "base_index": 2845.53,
         "change": 155,
         "change_pct": 1.57
       },
@@ -28964,7 +28964,7 @@
         "volume": 149952,
         "trade_value": 1619699282,
         "nav": 10818.74,
-        "base_index": 287.93,
+        "base_index": 290.07,
         "change": 65,
         "change_pct": 0.61
       },
@@ -28991,7 +28991,7 @@
         "volume": 74617,
         "trade_value": 867270625,
         "nav": 11692.32,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 185,
         "change_pct": 1.62
       },
@@ -29018,7 +29018,7 @@
         "volume": 92465,
         "trade_value": 928347549,
         "nav": 10077.47,
-        "base_index": 3058.77,
+        "base_index": 3082.71,
         "change": 65,
         "change_pct": 0.65
       },
@@ -29045,7 +29045,7 @@
         "volume": 44359,
         "trade_value": 534125756,
         "nav": 12159.31,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": 185,
         "change_pct": 1.57
       },
@@ -29099,7 +29099,7 @@
         "volume": 2230,
         "trade_value": 19016290,
         "nav": 8522.96,
-        "base_index": 4156.79,
+        "base_index": 4223.18,
         "change": 60,
         "change_pct": 0.71
       },
@@ -29179,7 +29179,7 @@
         "volume": 13063,
         "trade_value": 78280355,
         "nav": 5944.95,
-        "base_index": 1285.57,
+        "base_index": 1286.43,
         "change": -10,
         "change_pct": -0.17
       },
@@ -29206,7 +29206,7 @@
         "volume": 311342,
         "trade_value": 2634243878,
         "nav": 8727.66,
-        "base_index": 5713.34,
+        "base_index": 5695.93,
         "change": 270,
         "change_pct": 3.31
       },
@@ -29231,7 +29231,7 @@
         "volume": 61391,
         "trade_value": 494370280,
         "nav": 8091.68,
-        "base_index": 3047.68,
+        "base_index": 3177.59,
         "change": 60,
         "change_pct": 0.75
       },
@@ -29257,7 +29257,7 @@
         "volume": 34921,
         "trade_value": 189773865,
         "nav": 5474.47,
-        "base_index": 2371.23,
+        "base_index": 2325.47,
         "change": -80,
         "change_pct": -1.46
       },
@@ -29826,7 +29826,7 @@
         "volume": 107370,
         "trade_value": 812223380,
         "nav": 7437.1,
-        "base_index": 1725.19,
+        "base_index": 1719.04,
         "change": -100,
         "change_pct": -1.32
       },
@@ -29853,7 +29853,7 @@
         "volume": 9,
         "trade_value": 161970,
         "nav": 17994.62,
-        "base_index": 3412.42,
+        "base_index": 3419.62,
         "change": 25,
         "change_pct": 0.14
       },
@@ -30135,7 +30135,7 @@
         "volume": 132,
         "trade_value": 2069095,
         "nav": 15831.31,
-        "base_index": 14109.47,
+        "base_index": 14439.7,
         "change": -95,
         "change_pct": -0.6
       },
@@ -30162,7 +30162,7 @@
         "volume": 8466,
         "trade_value": 35501289,
         "nav": 4305.82,
-        "base_index": 3743.48,
+        "base_index": 3800.4,
         "change": 55,
         "change_pct": 1.32
       },
@@ -30268,7 +30268,7 @@
         "volume": 1834,
         "trade_value": 59736320,
         "nav": 32384.34,
-        "base_index": 214.21,
+        "base_index": 213.45,
         "change": -185,
         "change_pct": -0.57
       },
@@ -30376,7 +30376,7 @@
         "volume": 4731,
         "trade_value": 72136745,
         "nav": 15601.82,
-        "base_index": 7961.04,
+        "base_index": 7996.39,
         "change": 660,
         "change_pct": 4.51
       },
@@ -30455,7 +30455,7 @@
         "volume": 436,
         "trade_value": 7651117,
         "nav": 17565.22,
-        "base_index": 4704.01,
+        "base_index": 4792.14,
         "change": 265,
         "change_pct": 1.53
       },
@@ -30482,7 +30482,7 @@
         "volume": 1217,
         "trade_value": 15783410,
         "nav": 13001.22,
-        "base_index": 2380.33,
+        "base_index": 2373.71,
         "change": 15,
         "change_pct": 0.12
       },
@@ -30509,7 +30509,7 @@
         "volume": 6218,
         "trade_value": 60744656,
         "nav": 9774.08,
-        "base_index": 726.42,
+        "base_index": 731.57,
         "change": 60,
         "change_pct": 0.62
       },
@@ -30536,7 +30536,7 @@
         "volume": 72919,
         "trade_value": 675088957,
         "nav": 9293.98,
-        "base_index": 261.53,
+        "base_index": 264.8,
         "change": 130,
         "change_pct": 1.43
       },
@@ -30778,7 +30778,7 @@
         "volume": 340901,
         "trade_value": 3207097208,
         "nav": 9379.24,
-        "base_index": 112.77,
+        "base_index": 112.89,
         "change": -75,
         "change_pct": -0.79
       },
@@ -30805,7 +30805,7 @@
         "volume": 17369,
         "trade_value": 166909885,
         "nav": 9601.85,
-        "base_index": 112.77,
+        "base_index": 112.89,
         "change": -30,
         "change_pct": -0.31
       },
@@ -30832,7 +30832,7 @@
         "volume": 2737,
         "trade_value": 12493125,
         "nav": 4569.08,
-        "base_index": 102.44,
+        "base_index": 102.38,
         "change": -50,
         "change_pct": -1.08
       },
@@ -30859,7 +30859,7 @@
         "volume": 2012138,
         "trade_value": 17186074566,
         "nav": 8514.43,
-        "base_index": 569.2,
+        "base_index": 569.93,
         "change": -85,
         "change_pct": -0.99
       },
@@ -30886,7 +30886,7 @@
         "volume": 678528,
         "trade_value": 4780222911,
         "nav": 7040.52,
-        "base_index": 569.2,
+        "base_index": 569.93,
         "change": -25,
         "change_pct": -0.35
       },
@@ -30913,7 +30913,7 @@
         "volume": 55888,
         "trade_value": 387384028,
         "nav": 6929.98,
-        "base_index": 105.38,
+        "base_index": 103.99,
         "change": -10,
         "change_pct": -0.14
       },
@@ -30940,7 +30940,7 @@
         "volume": 80147,
         "trade_value": 648758509,
         "nav": 8133.34,
-        "base_index": 989.97,
+        "base_index": 1001.69,
         "change": -5,
         "change_pct": -0.06
       },
@@ -31043,7 +31043,7 @@
         "volume": 162124,
         "trade_value": 2154436313,
         "nav": 13258.24,
-        "base_index": 287.93,
+        "base_index": 290.07,
         "change": 85,
         "change_pct": 0.64
       },
@@ -31070,7 +31070,7 @@
         "volume": 568216,
         "trade_value": 13694502285,
         "nav": 24237.57,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 355,
         "change_pct": 1.5
       },
@@ -31097,7 +31097,7 @@
         "volume": 21970,
         "trade_value": 81872735,
         "nav": 3794.74,
-        "base_index": 2532.81,
+        "base_index": 2671.69,
         "change": 30,
         "change_pct": 0.81
       },
@@ -31123,7 +31123,7 @@
         "volume": 16920,
         "trade_value": 502081465,
         "nav": 29925.44,
-        "base_index": 16948.2,
+        "base_index": 17109.94,
         "change": 20,
         "change_pct": 0.07
       },
@@ -31177,7 +31177,7 @@
         "volume": 566449,
         "trade_value": 15702493856,
         "nav": 28005.17,
-        "base_index": 27406.3,
+        "base_index": 27826.76,
         "change": 430,
         "change_pct": 1.58
       },
@@ -31204,7 +31204,7 @@
         "volume": 31635,
         "trade_value": 376861853,
         "nav": 11940.5,
-        "base_index": 1271.65,
+        "base_index": 1271.8,
         "change": -60,
         "change_pct": -0.5
       },
@@ -31231,7 +31231,7 @@
         "volume": 82776,
         "trade_value": 941424100,
         "nav": 11343.25,
-        "base_index": 154.85,
+        "base_index": 154.87,
         "change": -55,
         "change_pct": -0.48
       },
@@ -31258,7 +31258,7 @@
         "volume": 41688,
         "trade_value": 477085030,
         "nav": 11452.51,
-        "base_index": 3703.35,
+        "base_index": 3739.94,
         "change": 45,
         "change_pct": 0.4
       },
@@ -31285,7 +31285,7 @@
         "volume": 641,
         "trade_value": 5807770,
         "nav": 9132.67,
-        "base_index": 6613.04,
+        "base_index": 6736.28,
         "change": 155,
         "change_pct": 1.74
       },
@@ -31312,7 +31312,7 @@
         "volume": 127969,
         "trade_value": 1299157225,
         "nav": 10391.1,
-        "base_index": 1690.86,
+        "base_index": 1686.48,
         "change": -25,
         "change_pct": -0.25
       },
@@ -31339,7 +31339,7 @@
         "volume": 131411,
         "trade_value": 1917859097,
         "nav": 14609.23,
-        "base_index": 7152.19,
+        "base_index": 7261.62,
         "change": 170,
         "change_pct": 1.18
       },
@@ -31366,7 +31366,7 @@
         "volume": 18753,
         "trade_value": 190147524,
         "nav": 10165.65,
-        "base_index": 1218.21,
+        "base_index": 1233.38,
         "change": 285,
         "change_pct": 2.89
       },
@@ -31393,7 +31393,7 @@
         "volume": 7236,
         "trade_value": 82337821,
         "nav": 11394.94,
-        "base_index": 786.66,
+        "base_index": 796.94,
         "change": 225,
         "change_pct": 2.02
       },
@@ -31420,7 +31420,7 @@
         "volume": 1713,
         "trade_value": 18119432,
         "nav": 10588.7,
-        "base_index": 1897.43,
+        "base_index": 1922.22,
         "change": 95,
         "change_pct": 0.9
       },
@@ -31474,7 +31474,7 @@
         "volume": 649731,
         "trade_value": 5022390957,
         "nav": 7793.01,
-        "base_index": 1543.22,
+        "base_index": 1564.67,
         "change": 0,
         "change_pct": 0.0
       },
@@ -31501,7 +31501,7 @@
         "volume": 6393,
         "trade_value": 204916509,
         "nav": 32868.52,
-        "base_index": 36837.42,
+        "base_index": 37520.86,
         "change": 925,
         "change_pct": 3.0
       },
@@ -31528,7 +31528,7 @@
         "volume": 419210,
         "trade_value": 9016580851,
         "nav": 21726.69,
-        "base_index": 36837.42,
+        "base_index": 37520.86,
         "change": 375,
         "change_pct": 1.78
       },
@@ -31608,7 +31608,7 @@
         "volume": 31,
         "trade_value": 330130,
         "nav": 10675.26,
-        "base_index": 305.75,
+        "base_index": 310.04,
         "change": 215,
         "change_pct": 2.06
       },
@@ -31635,7 +31635,7 @@
         "volume": 3369,
         "trade_value": 29903420,
         "nav": 8942.59,
-        "base_index": 2782.41,
+        "base_index": 2821.22,
         "change": 150,
         "change_pct": 1.72
       },
@@ -31662,7 +31662,7 @@
         "volume": 39574,
         "trade_value": 355704369,
         "nav": 8997.96,
-        "base_index": 393.71,
+        "base_index": 394.45,
         "change": 15,
         "change_pct": 0.17
       },
@@ -31715,7 +31715,7 @@
         "volume": 7849,
         "trade_value": 196424226,
         "nav": 25232.0,
-        "base_index": 1743.83,
+        "base_index": 1735.84,
         "change": -180,
         "change_pct": -0.72
       },
@@ -31875,7 +31875,7 @@
         "volume": 8582,
         "trade_value": 92951455,
         "nav": 10981.75,
-        "base_index": 1080.41,
+        "base_index": 1095.75,
         "change": -40,
         "change_pct": -0.37
       },
@@ -31956,7 +31956,7 @@
         "volume": 96099,
         "trade_value": 2230466507,
         "nav": 23337.77,
-        "base_index": 8589.86,
+        "base_index": 8880.69,
         "change": 355,
         "change_pct": 1.56
       },
@@ -32037,7 +32037,7 @@
         "volume": 737,
         "trade_value": 6127130,
         "nav": 8412.92,
-        "base_index": 659.78,
+        "base_index": 665.19,
         "change": -30,
         "change_pct": -0.36
       },
@@ -32064,7 +32064,7 @@
         "volume": 599,
         "trade_value": 4676485,
         "nav": 7790.78,
-        "base_index": 4546.34,
+        "base_index": 4561.55,
         "change": -45,
         "change_pct": -0.57
       },
@@ -32091,7 +32091,7 @@
         "volume": 909,
         "trade_value": 7871756,
         "nav": 8634.01,
-        "base_index": 3501.41,
+        "base_index": 3523.62,
         "change": -30,
         "change_pct": -0.35
       },
@@ -32145,7 +32145,7 @@
         "volume": 1635,
         "trade_value": 22755715,
         "nav": 13964.45,
-        "base_index": 3868.68,
+        "base_index": 3878.57,
         "change": -15,
         "change_pct": -0.11
       },
@@ -32226,7 +32226,7 @@
         "volume": 2503,
         "trade_value": 49046755,
         "nav": 19376.66,
-        "base_index": 6053.79,
+        "base_index": 6054.75,
         "change": 110,
         "change_pct": 0.57
       },
@@ -32442,7 +32442,7 @@
         "volume": 1497,
         "trade_value": 14711740,
         "nav": 9693.94,
-        "base_index": 1284.51,
+        "base_index": 1278.79,
         "change": -30,
         "change_pct": -0.31
       },
@@ -32469,7 +32469,7 @@
         "volume": 468,
         "trade_value": 2404140,
         "nav": 5083.87,
-        "base_index": 3539.0,
+        "base_index": 3554.57,
         "change": -35,
         "change_pct": -0.68
       },
@@ -32630,7 +32630,7 @@
         "volume": 204691,
         "trade_value": 3317350039,
         "nav": 16314.45,
-        "base_index": 9289.44,
+        "base_index": 9398.1,
         "change": 55,
         "change_pct": 0.34
       },
@@ -33139,7 +33139,7 @@
         "volume": 6984,
         "trade_value": 195093622,
         "nav": 28064.82,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 550,
         "change_pct": 2.01
       },
@@ -33166,7 +33166,7 @@
         "volume": 69,
         "trade_value": 1312265,
         "nav": 19079.17,
-        "base_index": 3653.33,
+        "base_index": 3689.49,
         "change": 165,
         "change_pct": 0.87
       },
@@ -33489,7 +33489,7 @@
         "volume": 5581,
         "trade_value": 67820839,
         "nav": 12489.4,
-        "base_index": 5587.01,
+        "base_index": 5606.12,
         "change": 130,
         "change_pct": 1.09
       },
@@ -33513,7 +33513,7 @@
         "volume": 231189,
         "trade_value": 16253618396,
         "nav": 71792.23,
-        "base_index": 18400.45,
+        "base_index": 18141.5,
         "change": -590,
         "change_pct": -0.83
       },
@@ -33540,7 +33540,7 @@
         "volume": 25211,
         "trade_value": 409594630,
         "nav": 16354.44,
-        "base_index": 3760.64,
+        "base_index": 3815.97,
         "change": -220,
         "change_pct": -1.34
       },
@@ -33594,7 +33594,7 @@
         "volume": 7844,
         "trade_value": 78733005,
         "nav": 10142.25,
-        "base_index": 4625.43,
+        "base_index": 4700.01,
         "change": 135,
         "change_pct": 1.37
       },
@@ -33621,7 +33621,7 @@
         "volume": 21,
         "trade_value": 198780,
         "nav": 9515.24,
-        "base_index": 1174.1,
+        "base_index": 1197.63,
         "change": -90,
         "change_pct": -0.94
       },
@@ -33647,7 +33647,7 @@
         "volume": 31919,
         "trade_value": 563300447,
         "nav": 17508.16,
-        "base_index": 7551.25,
+        "base_index": 7646.44,
         "change": 180,
         "change_pct": 1.04
       },
@@ -33674,7 +33674,7 @@
         "volume": 14352,
         "trade_value": 60998028,
         "nav": 4244.89,
-        "base_index": 303.68,
+        "base_index": 304.53,
         "change": 70,
         "change_pct": 1.67
       },
@@ -33782,7 +33782,7 @@
         "volume": 19457,
         "trade_value": 151878750,
         "nav": 7865.03,
-        "base_index": 2842.77,
+        "base_index": 2919.17,
         "change": -15,
         "change_pct": -0.19
       },
@@ -33809,7 +33809,7 @@
         "volume": 16658,
         "trade_value": 295533785,
         "nav": 17820.57,
-        "base_index": 7196.6,
+        "base_index": 7301.33,
         "change": 280,
         "change_pct": 1.61
       },
@@ -33836,7 +33836,7 @@
         "volume": 23805,
         "trade_value": 260915160,
         "nav": 10951.71,
-        "base_index": 287.05,
+        "base_index": 289.18,
         "change": 75,
         "change_pct": 0.69
       },
@@ -33863,7 +33863,7 @@
         "volume": 2572,
         "trade_value": 32135460,
         "nav": 12585.85,
-        "base_index": 5100.29,
+        "base_index": 5177.4,
         "change": 265,
         "change_pct": 2.17
       },
@@ -33916,7 +33916,7 @@
         "volume": 9603,
         "trade_value": 100790110,
         "nav": 10560.14,
-        "base_index": 3009.36,
+        "base_index": 3032.91,
         "change": 55,
         "change_pct": 0.53
       },
@@ -33943,7 +33943,7 @@
         "volume": 1181,
         "trade_value": 55663075,
         "nav": 47745.72,
-        "base_index": 15360.77,
+        "base_index": 15588.24,
         "change": 1315,
         "change_pct": 2.86
       },
@@ -33970,7 +33970,7 @@
         "volume": 472,
         "trade_value": 57426480,
         "nav": 121462.51,
-        "base_index": 606.73,
+        "base_index": 606.97,
         "change": -1010,
         "change_pct": -0.82
       },
@@ -33997,7 +33997,7 @@
         "volume": 0,
         "trade_value": 0,
         "nav": 58702.32,
-        "base_index": 1271.65,
+        "base_index": 1271.8,
         "change": -395,
         "change_pct": -0.67
       },
@@ -34051,7 +34051,7 @@
         "volume": 4824,
         "trade_value": 40261705,
         "nav": 8367.76,
-        "base_index": 1564.98,
+        "base_index": 1578.3,
         "change": 80,
         "change_pct": 0.97
       },
@@ -34078,7 +34078,7 @@
         "volume": 20494,
         "trade_value": 243143602,
         "nav": 12167.28,
-        "base_index": 5832.56,
+        "base_index": 6292.42,
         "change": 240,
         "change_pct": 2.09
       },
@@ -34105,7 +34105,7 @@
         "volume": 425,
         "trade_value": 35671959,
         "nav": 83956.69,
-        "base_index": 1136.01,
+        "base_index": 1140.31,
         "change": -305,
         "change_pct": -0.36
       },
@@ -34132,7 +34132,7 @@
         "volume": 16966,
         "trade_value": 774853890,
         "nav": 45651.43,
-        "base_index": 92.18,
+        "base_index": 92.29,
         "change": -420,
         "change_pct": -0.91
       },
@@ -34159,7 +34159,7 @@
         "volume": 530,
         "trade_value": 10344360,
         "nav": 19730.85,
-        "base_index": 6942.75,
+        "base_index": 7069.14,
         "change": 375,
         "change_pct": 1.96
       },
@@ -34480,7 +34480,7 @@
         "volume": 3644,
         "trade_value": 61262875,
         "nav": 16741.59,
-        "base_index": 2889.27,
+        "base_index": 2903.0,
         "change": 295,
         "change_pct": 1.79
       },
@@ -34614,7 +34614,7 @@
         "volume": 1256,
         "trade_value": 8380960,
         "nav": 6548.75,
-        "base_index": 1460.35,
+        "base_index": 1459.91,
         "change": -45,
         "change_pct": -0.68
       },
@@ -34641,7 +34641,7 @@
         "volume": 5420,
         "trade_value": 27300017,
         "nav": 5025.17,
-        "base_index": 2583.93,
+        "base_index": 2585.89,
         "change": -75,
         "change_pct": -1.47
       },
@@ -34882,7 +34882,7 @@
         "volume": 620,
         "trade_value": 16507232,
         "nav": 27180.83,
-        "base_index": 6942.75,
+        "base_index": 7069.14,
         "change": 1280,
         "change_pct": 5.02
       },
@@ -34936,7 +34936,7 @@
         "volume": 53,
         "trade_value": 1251685,
         "nav": 23668.47,
-        "base_index": 1054.97,
+        "base_index": 1066.02,
         "change": 625,
         "change_pct": 2.72
       },
@@ -34963,7 +34963,7 @@
         "volume": 3950,
         "trade_value": 59181385,
         "nav": 14967.74,
-        "base_index": 2917.71,
+        "base_index": 2925.55,
         "change": 130,
         "change_pct": 0.88
       },
@@ -34990,7 +34990,7 @@
         "volume": 9816,
         "trade_value": 127852873,
         "nav": 12997.14,
-        "base_index": 1454.72,
+        "base_index": 1457.46,
         "change": 20,
         "change_pct": 0.16
       },
@@ -35205,7 +35205,7 @@
         "volume": 0,
         "trade_value": 0,
         "nav": 15352.15,
-        "base_index": 11629.65,
+        "base_index": 11595.66,
         "change": 0,
         "change_pct": 0.0
       },
